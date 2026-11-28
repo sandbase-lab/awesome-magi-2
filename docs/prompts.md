@@ -2,17 +2,17 @@
 
 English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../README.md)
 
-75 MAGI-2 videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with MAGI-2 on SandBase Lab. New to prompting MAGI-2? Start with the [prompt guide](prompt-guide.md).
+79 MAGI-2 videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with MAGI-2 on SandBase Lab. New to prompting MAGI-2? Start with the [prompt guide](prompt-guide.md).
 
 Each entry quotes the creator's post as published on X. Some posts put the prompt in a reply or behind a link, so open the post on X to read the full thread. Posts keep the creator's language.
 
-- [Short films](#short-film) (24)
+- [Short films](#short-film) (23)
 - [Music videos](#music-video) (1)
 - [Anime](#anime) (11)
-- [Action](#action) (14)
-- [Ads](#ad) (4)
-- [Tests & comparisons](#comparison) (12)
-- [Model showcases](#showcase) (9)
+- [Action](#action) (13)
+- [Ads](#ad) (5)
+- [Tests & comparisons](#comparison) (16)
+- [Model showcases](#showcase) (10)
 
 <a id="short-film"></a>
 
@@ -118,32 +118,6 @@ Family 3D animation
 
 AI animation space got a serious contender 
 Created with MAGI-2 on Higgsfield
-```
-
-### Grandmother Protecting Her Secret Thanksgiving Recipe
-
-[@airina_xyz](https://x.com/airina_xyz/status/2125756210079318458) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2125756210079318458/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2125756210079318458?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
-
-```text
-Grandma protects her Thanksgiving recipe like classified information.
-
-I wanted to explore cinematic genre control, suspenseful editing, consistent props and understated comedic performances.
-
-Created with MAGI-2 at Higgsfield.
-
-Prompt:
-
-20-second cinematic espionage comedy. An original elderly grandmother with silver hair, oversized spectacles and a burgundy cardigan treats her secret Thanksgiving stuffing recipe as a highly classified document. Cozy vintage kitchen, dramatic shadows, warm autumn colors and intensely serious acting.
-00:00–00:02: Extreme close-up of a small brass key turning inside a locked kitchen drawer.
-00:02–00:04: Grandma cautiously examines the hallway before opening the drawer.
-00:04–00:06: Macro shot of her removing a weathered handwritten recipe card.
-00:06–00:08: Low-angle shot of her suspiciously closing the kitchen curtains.
-00:08–00:10: Overhead shot of her measuring a secret combination of herbs.
-00:10–00:12: Close-up of her granddaughter quietly approaching the kitchen doorway.
-00:12–00:14: Grandma immediately hides the recipe card beneath her apron.
-00:14–00:17: The granddaughter asks, "Can I have the recipe?"
-00:17–00:20: Grandma leans closer and whispers, "Nice try."
-Maintain consistent characters, recipe-card appearance and kitchen layout. Dramatic spy-thriller lighting, subtle facial acting, precise hand movements and sharp reaction cuts. SFX: key turning, drawer opening, footsteps, rustling paper and synchronized dialogue. No music.
 ```
 
 ### First person encounter with a mysterious cave dweller
@@ -580,16 +554,6 @@ AUDIO: Realistic chopping, sizzling eggs, footsteps, utensils clinking, subtle k
 IMPORTANT: Every scene must connect naturally to the next. Avoid sudden cuts, inconsistent characters, floating objects, exaggerated movements, cartoon visuals, distorted hands, or artificial-looking food. The final result must look like a professionally filmed miniature cooking documentary.
 ```
 
-### Two kittens at a car wash
-
-[@Maxime887812](https://x.com/Maxime887812/status/2125836368794509566) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2125836368794509566/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2125836368794509566?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
-
-```text
-Two kittens, one car wash, and zero professionalism. A 10-second story told in three shots from one MAGI-2 prompt: sudsy scrubbing, a hose with a mind of its own, and one very soggy kitten, with the cuts, camera moves and sound all generated together.
-
-Created with MAGI-2 at Higgsfield
-```
-
 ### A winter day in a snowy residential street
 
 [@Ciri_ai](https://x.com/Ciri_ai/status/2125844812167569730) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2125844812167569730/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2125844812167569730?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
@@ -906,6 +870,24 @@ The camera is one locked viewpoint low on the wooden seat between the woman and 
 Shot like real self-filmed vlog footage in live-action photorealism: true skin texture with pores and fine hairs, film grain, natural light falloff, no beauty filter or skin smoothing, no 3D-render, CGI or AI-plastic gloss, staying razor-sharp through wind and motion. Never render a reference sheet or duplicate a subject. No subtitles, no on-screen text, no logo, no watermark.
 
 Diegetic sound only and absolutely no background music, not even at the end: tram bell clangs, wheels grinding on steel rails, creaking wood, rushing window wind, brake squeal and hiss, distant street murmur, the cat's soft meows and collar bell; her spoken lines are all live and frontal with the lips clearly visible and the mouth matching the words, in Korean, no voiceover.
+```
+
+### A man pauses time to steal milk tea
+
+[@joshesye](https://x.com/joshesye/status/2126608599350992944) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2126608599350992944/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2126608599350992944?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
+
+```text
+《他暂停了整个世界，只为偷走她的……》
+
+他终于鼓起勇气走向心动已久的女孩。
+
+观众以为，他要趁这一刻勇敢告白。
+
+没想到，他小心翼翼拿走的，竟然是女孩手中的霸王茶姬「伯牙绝弦」！
+
+ MAGI-2 prompt 👇
+
+#AI短剧 #AI视频 #MGIA  #剧情反转
 ```
 
 <a id="music-video"></a>
@@ -1545,78 +1527,6 @@ Sound: howling wind pitching with every drop, clattering scree, a rumbling rocks
 Global style lock: photoreal cinematic FPV; the chase only goes DOWN, nothing rises into the sky; the climax escalates rather than resolves, no directed ending; the blue sheep NEVER turns to face the predator or camera while running; EVERY background animal REACTS and keeps moving as the chase passes; the gully persists through the climax; no lion roar, no distortion, no subtitles, no watermarks. 16:9.
 ```
 
-### A cinematic action scene with purple lightning
-
-[@Gwsubsa](https://x.com/Gwsubsa/status/2125723926001225871) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2125723926001225871/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2125723926001225871?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
-
-```text
-When purple thunder takes over the battlefield. ⚡
-Made with MAGI-2 on Higgsfield.
-
-Prompt : 
-DURATION: Exactly 15 seconds
-FORMAT: 16:9, 4K, 60fps
-GENRE: Action blockbuster
-VISUAL: Ultra-photorealistic live-action, ARRI Alexa 65, IMAX cinematic scale, anamorphic cinematography, physically realistic VFX.
-CHARACTER REFERENCE LOCK — IMAGE 1
-Use the uploaded female portrait as the absolute facial identity reference.
-Transform the illustrated character into a believable real human actress while preserving her recognizable facial characteristics:
-Identical face shape and facial proportions.
-Same expressive almond-shaped eyes.
-Same nose, lips and natural facial details.
-Distinctive short black bob haircut with straight bangs.
-Same hair length, silhouette and fringe.
-Natural realistic skin texture, visible pores and subtle skin imperfections.
-She is an adult woman with a fearless, confident expression.
-WARDROBE: Black fitted tactical action jacket, black combat trousers, black boots and fingerless tactical gloves. Functional, elegant, athletic. No armor, no crown, no fantasy costume.
-Her weapon is a long metallic staff infused with brilliant purple electrical energy.
-Her face, hairstyle, body proportions and outfit must remain identical throughout the entire sequence.
-ENVIRONMENT
-A vast golden alpine grassland surrounded by autumn trees, natural rock formations and towering snow-covered mountains beneath dramatic golden-hour sunlight.
-Fourteen identical-design hell monsters attack her. Charred black muscular bodies, enormous horns, dorsal spikes, glowing red eyes, molten-red cracks and massive claws.
-ACTION SEQUENCE
-0.0–3.0s — PURPLE LIGHTNING BLITZ
-START MID-BATTLE!
-Ground-level wide shot. Fourteen monstrous creatures charge toward the woman through the golden grass.
-She instantly disappears in a violent purple lightning flash.
-WHIP PAN!
-She materializes between the monsters, spinning her staff through three consecutive devastating strikes: horizontal smash, diagonal reversal, overhead crushing blow.
-Each impact launches monsters backward with realistic body momentum.
-Purple lightning illuminates her face. Grass, dirt and rocks explode outward.
-3.0–5.5s — TELEPORTATION COMBAT
-Aggressive 180-degree camera orbit.
-Three monsters attack simultaneously.
-She teleports behind the first, dodges the second monster’s enormous claw, then leaps above the third.
-Mid-air, she performs a powerful spinning staff strike.
-Six translucent purple spectral staffs materialize around her, intercepting incoming monsters with synchronized strikes.
-She lands in a low sliding stance, dragging her staff across the ground.
-A semicircular purple energy shockwave blasts through the surrounding enemies.
-5.5–8.0s — DIMENSIONAL RUPTURE
-Extreme close-up of her determined eyes.
-She drives her staff into the earth.
-BOOM!
-Purple electrical fractures spread across the ground. Rocks rise into the air. Grass bends outward under the pressure.
-Twelve spectral staffs materialize in a rotating formation around her.
-She pulls her weapon upward and swings horizontally.
-A gigantic purple dimensional rift tears open across the battlefield.
-Monsters are violently pulled into the rupture, disintegrating into black smoke and glowing particles.
-Camera rapidly pushes toward the rift, then whip-pans back to her.
-8.0–11.5s — TWELVE STAFF EXECUTION
-A massive horned monster leaps directly toward her.
-She instantly teleports through its attack, appearing behind its back.
-Twelve spectral staffs orbit her at incredible speed.
-She performs a rapid three-direction teleportation combo:
-LEFT — horizontal lightning strike.
-RIGHT — diagonal crushing strike.
-ABOVE — devastating aerial downward strike.
-Simultaneously, the spectral staffs fire concentrated purple lightning projectiles at the remaining monsters.
-Multiple explosions illuminate the mountains.
-She launches vertically into the sky, leaving a spiraling purple lightning trail.
-11.5–15.0s — DIVINE THUNDER ANNIHILATION
-EXTREME LOW-ANGLE SHOT!
-Al…
-```
-
 ### Fast choreography sequence testing physical motion and weight
 
 [@VirgowatiShema](https://x.com/VirgowatiShema/status/2125775625797632020) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2125775625797632020/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2125775625797632020?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
@@ -1769,16 +1679,6 @@ Close-up of the protagonist's armored face, red light reflecting across the helm
 The monster disappears into distant smoke as the destruction settles. The protagonist lands firmly in the center of the shattered elevated highway, facing away from the camera, wings fully extended. R…
 ```
 
-### Jackie Chan fighting Bruce Lee
-
-[@pound75423](https://x.com/pound75423/status/2125952174480081012) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2125952174480081012/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2125952174480081012?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
-
-```text
-MAGI-2, are you sure you're not blocking IP characters?
- I can actually have Jackie Chan fight Bruce Lee?
-Below the prompt
-```
-
 ### Storm of the black tide sea adventure
 
 [@Hope_Ai01](https://x.com/Hope_Ai01/status/2126002457939702011) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2126002457939702011/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2126002457939702011?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
@@ -1903,6 +1803,26 @@ END STATE: petals fall in a slow spiral; six bridesmaids hold a frozen pose with
 9–12s — A flower boy of nine in a tiny waistcoat holds a party confetti p…
 ```
 
+### Downhill run generated from a single drawing
+
+[@JADM823](https://x.com/JADM823/status/2126748539481116691) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2126748539481116691/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2126748539481116691?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
+
+```text
+Happy to announce I am part of Az8 CPP
+I'm testing the agent workflow to run my first Magi-2 video which was a pretty seamless experience. Details and prompts included:
+
+Created with @AZ8_official and Zumi, its creative agent.
+  🧠 Zumi: wrote the 30 s treatment, beat by beat, from one illustration
+  🎬 Magi-2: one 30 s generation, native 1080p with sound
+  🏷️ AZ8 logo finish
+
+  One drawing in, a whole downhill run out.
+  Which street taught you to fly?
+  #AZ8 #zumi @AZ8official_JP 
+
+Check out my prompt below and Zumi prompt agent response in thread:
+```
+
 <a id="ad"></a>
 
 ## Ads
@@ -2014,6 +1934,18 @@ SHOT 05 | 12–15s: The completed dish rotates slowly under dramatic restaurant 
 BGM: Sophisticated jazz mixed with rhythmic kitchen sounds, knife impacts, sizzling butter and subtle orchestral accents.
 ```
 
+### A live-action car commercial in the desert
+
+[@shikoba_86](https://x.com/shikoba_86/status/2126727124916584781) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2126727124916584781/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2126727124916584781?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
+
+```text
+Prompt Share Magi-2 : 
+
+15 seconds. Live-action car commercial, shot on 35mm film, desaturated, natural grain, not over-graded. Fast edit, hard cuts every 1–2 seconds. A sand-coloured pickup truck in the desert at sunset. Quick cuts: a boot slamming the accelerator; the rear wheels spinning and throwing sand; the truck jumping a dune crest, all four wheels in the air; a hard landing, suspension compressing; a drift through a wide bend, a wall of dust hitting the lens; the truck sliding to a stop on top of a dune, dust rolling past it into the sunset. Low, close, handheld shots, real speed, motion blur. Exactly one car. Sound: engine roaring, sand spraying, a heavy landing thud, wind. No music. No logos, no badges, no readable plates.
+
+tested on @YouArtStudio
+```
+
 <a id="comparison"></a>
 
 ## Tests & comparisons
@@ -2030,43 +1962,6 @@ MAGI-2 文生视频测试 🎬
 整体效果还是不错的，同样 1080p 比 Seedance 2.5 便宜很多很多，但是和 Seedance 2.5 480 p 的又差不太多！
 
 Seedance 2.5 又多了一个竞争对手了！
-
-prompt 👇
-```
-
-### Timeline control benchmark across four video models
-
-[@yrzhe_top](https://x.com/yrzhe_top/status/2125545203234718061) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2125545203234718061/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2125545203234718061?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
-
-```text
-Sand AI 的 MAGI-2，官方宣传“30 秒精准时间轴控制”
-
-我们直接在 @renoiseai 上用同一份 30 秒视频 prompt 测试（0s 咖啡萃取 → 5s 端盘穿梭 → 10s 橘猫突袭+水花慢镜 → 15s 单手接杯 → 20s 递杯对白 → 25s 悬崖航拍），把 MAGI-2、Seedance 2.5、Kling 4.0、Wan 3.0 一起测了一下，算真实平均时间误差（MAE）：
-
-1️⃣ MAGI-2：平均误差 0.21s（480 积分 / 20m10s）
-2️⃣ Seedance 2.5：平均误差 0.22s（2160 积分 / 5m15s）
-3️⃣ Kling 4.0：平均误差 0.56s（1140 积分 / 无声）
-4️⃣ Wan 3.0 Prime：平均误差 0.72s（1080 积分 / 4m34s）
-
-差距其实非常直观：
-- 节奏断层：第 12 秒左右，上面两家已经稳稳进入冰柠檬水腾空慢镜，下面 Kling 4.0 和 Wan 3.0 Prime 还在慢半拍拍猫起跳，中段节点普遍飘出 1 秒以上；
-- 物理与连贯性：下面两个模型不仅跟不上 prompt，还出现挺离谱的物理穿帮——单手接杯时水明明洒了一地，接住的杯子里水还是满的；而且镜头衔接很生硬，像被人硬剪切断，不像连贯拍下来的；
-
-MAGI-2 vs Seedance 2.5：时间轴遵循度几乎打平，要速度、剧情连贯和物品守恒，Seedance 2.5 依然最稳，但 MAGI-2 便宜好几倍是真的香啊😍
-
-不过现在 renoise 折扣力度很大，直接两折大甩卖比 magi 还便宜，这么一对比 sand 其实也没那么香了🌚
-
-#MAGI2 #Seedance25 #Kling #Wan #AIVideo #Renoise
-```
-
-### Image to video test of human skin texture
-
-[@johnAGI168](https://x.com/johnAGI168/status/2125578530272821680) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2125578530272821680/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2125578530272821680?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
-
-```text
-MAGI-2 图生视频测试 🎬
-
-真人皮肤质感还是感觉怪怪的 就没有那么自然好像！
 
 prompt 👇
 ```
@@ -2102,27 +1997,6 @@ Created with MAGI-2 on @Higgsfield, 1080p straight out.
 
 I gave it five timestamps and five looks. It gave me one continuous shot that changes art style every six seconds and keeps the subject locked the whole way. 
 Prompt in the comments 👇
-```
-
-### Emotional acting comparison across three AI video models
-
-[@nanyuan0412](https://x.com/nanyuan0412/status/2125801037558870158) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2125801037558870158/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2125801037558870158?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
-
-```text
-这是三款模型的情绪戏的一个横向对比，如果不看答案
-
-兄弟们光凭肤质、微表情递进和最后那句台词的声音，能对号入座猜出哪条是 Seedance 2.5、哪条是 可灵 4.0、哪条是新出的 MAGI-2 吗？（全在 @renoiseai 工作台一键生成）
-
-关键promp
-
-【12 秒 6 层细腻微表情表演时间轴（单一连续过肩镜头，不切镜）】
-0–2.5 秒｜【特写（CU）｜受伤失神、强忍破碎】过肩特写紧锁女主角面部。她微微仰头直视前景沉默的男主，清澈深棕眼眸在细银框镜片后泛红蓄满一层薄泪，下眼睑微红，嘴唇极轻地微张、呼吸轻浅发颤，目光里满是压抑的委屈、不舍与难以置信，眼神牢牢停留在他脸上不曾移开。
-2.5–4.5 秒｜【特写（CU）｜咽下委屈、强挤懂事苦笑】她极轻地咽下一口气，双唇轻轻抿住，眼尾肌肉微微牵动，强忍酸涩在嘴角缓慢牵起一抹极其克制、温柔却满是心酸的苦笑；笑意完全没有抵达通红发亮的眼底，挤出微笑的刹那，右眼下眼睑边缘盈出一滴晶莹泪珠正欲滑落。
-4.5–6.5 秒｜【特写（CU）｜镜片下悄悄拭泪 → 故作轻松露齿一笑】她迅速抬起修长白皙的右手，指尖极轻巧体面地从细银框眼镜下缘探入，用指背温柔飞快地拭去右眼角与颧骨上那抹湿润泪痕（动作轻缓不碰歪眼镜，严禁手掌穿模镜框）；手放下的同时，她故作轻松洒脱地向男主展开一个略微露齿的明朗微笑，鼻尖微红，眼神透着令人心疼的强撑懂事。
-6.5–9.5 秒｜【镜头极缓后拉半步至中近景（MCU）｜笑意褪去、平静说出告别】那抹勉强撑起的露齿笑意在半秒内缓缓收敛平复，她轻轻向后微退半步（摄影机同步极柔和地微拉至中近景，完整露出黑色大方领与锁骨四叶银钻吊坠），迎着他沉默的目光深深吸进一口极轻的气，眼神流露彻底接受现实后的疲惫与释然，嘴唇自然轻启，用极轻柔、克制、尾音带一丝极细微气声哽咽的中文说出唯一一句台词：“那我走了。”（发音清晰自然，口型严格对应四个中文字，绝不夸张嘶吼）。
-9.5–12 秒｜【中近景（MCU）｜礼貌微颔首 → 垂眸转身离去】说完最后一个字，她极其克制地抿唇浅浅点了一下头，随后彻底移开视线、缓缓垂下眼帘，黑长直发顺着肩头滑落微遮侧脸，她轻缓转向画面左侧（向镜头外侧身离去），在留白与夜风余韵中平滑收束。
-
-猜完之后可以去长文里面看看案例 02 看看自己有没有猜对 ⬇️
 ```
 
 ### Cross-model benchmark test using same prompt
@@ -2288,6 +2162,121 @@ Black Friday pricing makes this kind of dumb cheap
 MAGI-2 prompt 👇
 ```
 
+### Camera move comparison with a rider and gunman
+
+[@EvoLinkAi](https://x.com/EvoLinkAi/status/2126354110232375732) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2126354110232375732/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2126354110232375732?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
+
+```text
+Seedance 2.0 🆚 MAGI-2 on the same Blender camera move.
+
+Seedance shows the rider cleanly. MAGI-2 has richer colors, but the green block stays in frame and the gunman never fires in the second half.
+
+Would you trade better camerawork for a lower cost per shot?
+
+Prompt below 👇
+```
+
+### Comparing Boreal-H3 and Magi-2 on train labels
+
+[@Creatify_Labs](https://x.com/Creatify_Labs/status/2126485241863041074) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2126485241863041074/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2126485241863041074?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
+
+```text
+One train. Four labels. Each shown once. Boreal-H3 nails the order. Magi-2 loses count. Full prompt in the comments.
+```
+
+### Golf bunker shot physics test comparison
+
+[@Creatify_Labs](https://x.com/Creatify_Labs/status/2126485247684682220) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2126485247684682220/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2126485247684682220?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
+
+```text
+A bunker shot with a twist: one ball in the cup, one on the lip. Boreal-H3 lands it. Magi-2 drops a ball. Full prompt in the comments.
+```
+
+### Label tracking comparison of Boreal-H3 and Magi-2
+
+[@Creatify_Labs](https://x.com/Creatify_Labs/status/2126491025103634662) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2126491025103634662/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2126491025103634662?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
+
+```text
+Three labels: MOTOR, FRAME, BATTERY. Boreal-H3 shows all three. Magi-2 never does. Video is muted. Full prompt in the comments.
+```
+
+### Camera descending in a gallery test comparison
+
+[@Creatify_Labs](https://x.com/Creatify_Labs/status/2126491029935423717) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2126491029935423717/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2126491029935423717?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
+
+```text
+Camera starts high in the gallery, then comes down. The roll stops at the step. Boreal-H3 lands both. Magi-2 stays on the floor, and the carpet climbs the step. Full prompt in the comments.
+```
+
+### Animated romantic ocean adventure comparison
+
+[@saniaspeaks_](https://x.com/saniaspeaks_/status/2126543884130148365) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2126543884130148365/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2126543884130148365?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
+
+```text
+Two versions one beautiful ocean adventure.
+
+Seedance 2.5 1080p vs Magi-2 1080p in @openart_ai 
+
+Prompt I used for both video ↓
+
+Create an exactly 30-second beautiful hand-painted 2D animated romantic ocean adventure, inspired by the provided reference images.
+
+CHARACTER DESIGN AND OUTFIT CONSISTENCY:
+
+The young man has messy black hair, round glasses, and wears a navy blue knitted sweater, cream-colored trousers, and brown leather shoes.
+
+The young woman has a short black bob haircut and wears a soft lavender dress, a white cardigan, and white ballet flats.
+
+Keep both characters' faces, hairstyles, clothing colors, body proportions and accessories exactly consistent throughout every scene. Their outfits must never change.
+
+SCENE 1 (0–4s): The couple stands beside a small wooden boat in a peaceful seaside village. The girl carefully steps into the boat while the boy holds it steady. Her lavender dress and white cardigan move gently in the ocean breeze.
+
+SCENE 2 (4–7s): The boy rows the boat into the sparkling blue ocean. The girl sits opposite him, smiling. White seagulls fly above them as sunlight reflects beautifully on the water.
+
+SCENE 3 (7–11s): A gentle ocean wave rocks the boat. The girl laughs and holds the side for balance. The boy smiles and steadies the boat. A curious seagull circles above them.
+
+SCENE 4 (11–15s): A beautiful white lighthouse appears on a small rocky island. The couple looks excited as they approach. Colorful wildflowers grow between the rocks, and waves gently splash against the island.
+
+SCENE 5 (15–19s): The boy securely ties the boat to a small wooden dock and helps the girl step out. Together they walk up a winding stone pathway toward the lighthouse.
+
+SCENE 6 (19–23s): The couple climbs the lighthouse's spiral staircase and reaches the top balcony. They discover a breathtaking panoramic ocean view. The girl excitedly points toward distant sailing boats.
+
+SCENE 7 (23–27s): The couple stands together on the lighthouse balcony. The boy gently holds the girl's hand. Her lavender dress flows softly in the ocean breeze as they watch seagulls gliding over the sparkling sea.
+
+SCENE 8 (27–30s): A gorgeous orange and pink sunset spreads across the ocean. The couple sits together inside their little wooden boat near the island, watching the glowing lighthouse beam sweep across the water. Finish with a wide cinematic shot of the lighthouse, boat and sunset.
+
+VISUAL STYLE: Soft watercolor textures, beautiful hand-painted 2D animation, delicate pastel colors, detailed ocean backgrounds, expressive characters, natural flowing movements, gentle waves, graceful seagulls, warm cinematic lighting and smooth transitions.
+
+STRICT RULES: Maintain identical character designs and outfits throughout the entire video. The boy always wears his navy blue sweater and cream trousers. The girl always wears her lavender dress and white cardigan. No outfit changes, no random color changes, no character redesigns, no disappearing objects, no distorted anatomy, no 3D or photorealistic rendering.
+
+The final result should look like a beautiful, professionally hand-painted 2D animated romantic adventure with a dreamy ocean atmosphere.
+```
+
+### Actor monologue comparison in a therapist office
+
+[@gillesguerraz](https://x.com/gillesguerraz/status/2126620061158834414) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2126620061158834414/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2126620061158834414?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
+
+```text
+I feel MAGI-2 gave a stronger performance than Seedance 2.5's here.
+
+What do you think ?
+
+Prompt : 
+Static close-up, locked-off camera, shallow depth of field. Quiet therapist's office, soft window light. One continuous take, no cuts.
+
+0–4s: He stares at the floor, exhausted, long breath out. Quiet, flat, worn out: "I can't do this anymore."
+4–7s: Silence. He swallows, eyes slowly drift up toward someone off-screen.
+7–12s: Faint nostalgic half-smile, soft and slow: "Back then... one gift. One child. That was it."
+12–14s: The smile fades. Pause.
+14–19s: Jaw tightens, bitter, voice rising slightly: "Now? Fifty. Sixty. For one kid. They don't even have time to open them all."
+19–22s: He looks away, eyes glistening, lips trembling, trying to hold it together.
+22–26s: Voice cracking, barely a whisper: "Some go straight in the bin. Unopened."
+26–30s: Long pause. Then, breaking: "My gifts... in the bin." He presses his lips together, holding back tears, eyes closed.
+
+Audio: only his voice, intimate and close-miked, shaky breathing, a sniff near the end, room tone, distant clock ticking. No music.
+Performance: understated and restrained, tiredness turning into bitterness, then quietly breaking. Subtle micro-expressions, tears welling but not falling, no exaggerated gestures.
+```
+
 <a id="showcase"></a>
 
 ## Model showcases
@@ -2317,14 +2306,6 @@ I even forgot to post today, as I got lost in it... 😆
 More coming up, stay tuned.
 
 Prompt below 👇
-```
-
-### A Text-to-Video Generation Prompt Test
-
-[@mann_hodge](https://x.com/mann_hodge/status/2125742437708828994) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2125742437708828994/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2125742437708828994?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
-
-```text
-MAGI-2 t2v prompt: she has eleven butts
 ```
 
 ### Character closeup test generated with high permissiveness
@@ -2470,4 +2451,43 @@ I’ll leave the prompt for you in the comments 👇
 
 Made with Midjourney + Magi-2 + Suno + Capcut
 https://x.com/ToshiArte/status/2126345307214475774?a=tNHcaYRGXQvuV2tcjzI&s=20
+```
+
+### Real human model OOTD outfit change vlog by MAGI-2
+
+[@johnAGI168](https://x.com/johnAGI168/status/2126534486795960588) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2126534486795960588/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2126534486795960588?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
+
+```text
+真人模特OOTD穿搭变装Vlog 🎬
+
+不是这个旁白怎么那么像豆包的声音呢 🤨
+
+by MAGI-2 📺
+
+prompt 👇
+```
+
+### Open world gaming livestream using MAGI-2 on AZ8
+
+[@abs_crea8or](https://x.com/abs_crea8or/status/2126644451611123786) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2126644451611123786/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2126644451611123786?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
+
+```text
+I created my own AAA-style open-world gaming livestream using MAGI-2 on AZ8. The gameplay, graphics, and realistic streamer reactions look insane! 🔥
+
+Prompt:
+Create a 15-second ultra-realistic PC gaming livestream video in 16:9 landscape aspect ratio featuring a high-end open-world action game set in a dusty desert frontier region with red rock canyons, a long highway, an old railroad and a small roadside town. The entire video must look like a real PC gaming screen recording, with gameplay occupying approximately 85-90% of the screen and a small rectangular facecam overlay fixed on the right side showing one young adult man in a headset, sitting in an RGB-lit gaming setup, reacting naturally. The gameplay must remain the main focus at all times.
+
+Start (0-4s) with a male game protagonist in a worn leather vest, cowboy hat and sunglasses, running alongside a fast-moving freight train at golden hour, with a third-person camera behind him. A clean minimal HUD with a mini-map and a "reach the cargo car" objective marker sits in the corner. He leaps onto a ladder and climbs onto the roof of a boxcar as wind whips his clothes and dust kicks up. In the facecam, the streamer leans forward, eyes wide, gripping his controller.
+
+At 4-9s, he sprints across the train rooftops, jumping between moving cars as the train rounds a curve beside a deep canyon. A rival pickup truck with fictional markings races alongside on the dirt road, and its driver tries to ram the train. In the facecam, he shouts "No way, keep going!" and slaps his desk.
+
+At 9-13s, he reaches the cargo car, kicks open the door and grabs a glowing crate. The train enters a wooden trestle bridge, and he leaps off the roof, glides down with a parachute and lands on the bed of the pickup truck as it speeds alongside. Dust, sparks and realistic physics sell the landing. In the facecam, he throws his hands up, laughing in disbelief.
+
+At 13-15s, the truck swerves, launches off a dirt ramp and sails over the canyon in a brief slow-motion moment before landing hard, kicking up a huge cloud of dust. The screen shows a clean "mission passed" style banner with a subtle cinematic pull-back. In the facecam, the streamer stands up, celebrates with a victory shout and then drops back into his chair, laughing.
+
+Use realistic AAA open-world game graphics, a consistent character, vehicles and environment throughout, a smooth continuous gameplay camera, realistic physics and dust effects, detailed textures, volumetric lighting, warm golden-hour tones and natural motion blur. Keep the action non-graphic with no gore and no visible casualties.
+
+No real-world camera shots outside the gaming screen, no unnecessary transitions or unrelated scenes, no distorted vehicles, faces, hands or objects, no random UI changes, no flickering and no visual glitches. No game logos, watermarks or copyrighted character likenesses.
+
+The final result must look like an authentic PC gaming livestream recording, not a cinematic movie about someone playing a game. The streamer appears only inside the small facecam overlay on the right side.
 ```
