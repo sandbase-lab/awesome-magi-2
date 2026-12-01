@@ -2,17 +2,17 @@
 
 English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../README.md)
 
-79 MAGI-2 videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with MAGI-2 on SandBase Lab. New to prompting MAGI-2? Start with the [prompt guide](prompt-guide.md).
+76 MAGI-2 videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with MAGI-2 on SandBase Lab. New to prompting MAGI-2? Start with the [prompt guide](prompt-guide.md).
 
 Each entry quotes the creator's post as published on X. Some posts put the prompt in a reply or behind a link, so open the post on X to read the full thread. Posts keep the creator's language.
 
-- [Short films](#short-film) (23)
+- [Short films](#short-film) (21)
 - [Music videos](#music-video) (1)
-- [Anime](#anime) (11)
-- [Action](#action) (13)
-- [Ads](#ad) (5)
-- [Tests & comparisons](#comparison) (16)
-- [Model showcases](#showcase) (10)
+- [Anime](#anime) (10)
+- [Action](#action) (12)
+- [Ads](#ad) (6)
+- [Tests & comparisons](#comparison) (15)
+- [Model showcases](#showcase) (11)
 
 <a id="short-film"></a>
 
@@ -90,20 +90,6 @@ AUDIO
 ONLY natural breathing, footsteps, clothing movement, wind, birds chirping and subtle environmental sounds. Include realistic kissing and embrace sounds. ABSOLUTELY NO BACKGROUND MUSIC OR MUSICAL SCORE.
 ```
 
-### A three-part narrative with timestamped prompts
-
-[@MaAyyoub](https://x.com/MaAyyoub/status/2125673356015927750) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2125673356015927750/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2125673356015927750?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
-
-```text
-I wrote each 30s MAGI-2 prompt shot by shot with timestamps: beach at 0s, rooftop at 8s, city street at 16s. The cuts landed where I wrote them, and the vocals came out of the same generation, already on their lips.
-
-Two stills from my first clip kept the couple identical across three separate generations.
-
-Created with MAGI-2 at Higgsfield
-
-Prompts for all three generations below 👇
-```
-
 ### A cute 3D animated pet short film
 
 [@Dheepanratnam](https://x.com/Dheepanratnam/status/2125701889702457524) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2125701889702457524/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2125701889702457524?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
@@ -118,72 +104,6 @@ Family 3D animation
 
 AI animation space got a serious contender 
 Created with MAGI-2 on Higgsfield
-```
-
-### First person encounter with a mysterious cave dweller
-
-[@john87445528](https://x.com/john87445528/status/2125760471340839051) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2125760471340839051/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2125760471340839051?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
-
-```text
-新的标杆Sand Ai刚发布的 MAGI-2
-
-【成片】《她的一只鞋，在底下等她》｜陷空山无底洞。30秒，9:16竖屏，唐三藏双眼位置的第一人称，一镜到底。师徒四人进洞避风。一位女子坐在井边，请我扶她起身。我以为她站不稳，是因为掉了一只鞋。直到那只鞋穿在一只脚上，从井里走回来。
-
-【参考图】
-
-@图1@3c698b39-7c86-468b-8c6a-7d02f34cac25锁定女子的面容、眉眼和栗黑色高盘发。她约28岁，鬓边有两缕碎发，戴短铜坠耳环。
-
-本次上传的服装图@3b12acd3-8eab-4e6e-9212-9ea460dd7c73锁定黑金豹纹挂颈短裙。古铜金底、黑色斑纹、细碎亮片、挂颈深V、前襟窄横带、收腰，裙摆落在大腿上段。油灯移动时，转到光里的几片亮片依次亮起来。
-
-@图3@@7a831d83-2028-49b7-9804-ac0d89e6f27c锁定淡藕粉色薄丝袜，细密袜面有柔和珠光，大腿处可见浅粉花纹袜口。@图6锁定女子在正片中的完整造型和比例，鞋为黑漆皮尖头细高跟，鞋底朱红。右鞋前掌外缘磨掉一弯红漆，露出浅色月牙，左鞋底完整。
-
-@图4@c5333246-e095-45e6-a8d9-e7f467768b4d仅供唐三藏、孙悟空、猪八戒、沙僧的面容、体格、衣物与道具参考。@图5锁定洞内地形。女子开场时左脚穿鞋，空的右鞋斜搁在井沿。定装照里的双脚着鞋状态只在右脚归位后出现。
-
-【摄影、布景与站位】
-
-1974年意大利电影的35毫米Techniscope胶片质感，按竖幅构图。褪色Eastmancolor、粗颗粒、柔和老镜头、零星尘点与细划痕。唐代志怪电影的实体洞窟布景，湿石暗灰偏青。左后方洞口漏进一线阴天散光。沙僧右手提油灯，暖光只照到近处人脸、井沿和井口以下约一米。沙僧一收手，照在井壁上的光就跟着退回来。
-
-我站在石台中央，左侧是悟空、八戒，沙僧紧跟在我左后肩。女子侧坐在我右前方的矮石上，左脚着地，右膝在坐石背面，右小腿被石头和井沿挡住。她右手撑在石沿上，空鞋就在她手边。开场同一眼能看清她的脸、落地的左鞋、井沿上空着的右鞋。实拍视野约28毫米。风吹动我的袈裟，只有我挪脚、低头、失去平衡时，视线才跟着晃。
-
-【00—06秒｜她手边有一只空鞋】
-
-我进洞停步。女子坐在矮石上，左脚往回收了一点，细鞋跟在石上轻轻一响。沙僧的灯从我肩后送过来。我顺着声音看过去，先看见黑鞋口里淡粉色的袜踝，再看见旁边那只斜躺的右鞋。鞋口朝我，里面空着。鞋底翘起的一边露出朱红色，前掌那弯磨白的月牙正好迎光。
-
-女子向我伸出左手。等我从鞋上移开目光，她才轻声说：“长老，扶我一下。”
-
-【06—11秒｜她刚站起来，鞋就掉了】
-
-我递出右手。她握住我的手腕，左脚踩实，右手撑石起身。石面潮湿，她撑着的手掌往外滑了一寸，手背碰上空鞋的细跟。鞋在井沿上晃了半圈。
-
-我怕她跟着跌下去，赶紧托住她腰侧。她的重量落进我掌心，左手顺势覆在我的手背上。她抬脸看我，右耳的铜坠轻碰我胸前的袈裟搭扣。就在这声轻响后面，空鞋终于翻下去。红底朝上闪了一下，消失。 她仍靠着我，目光却已经落在井口，像在等人上来。
-
-【11—18秒｜等来的是一个人的脚步】
-
-八戒弯腰想捞。悟空横过金箍棒，轻轻拦住他胸口。几个人一起听。先留半拍风声和滴水。
-
-井下响起一声清脆的“嗒”。我以为是鞋跟撞了石头。紧接着，黑暗里传来前掌把水压开的湿响。隔一拍，又是鞋跟落下、前掌踩实，这一步离我们近多了。
-
-沙僧把灯往井口探。我低头，一只黑色尖头鞋正沿竖壁向上迈步。它抬脚时，朱红鞋底翻进灯光，外缘是刚才那道浅色月牙。脚再落下，这次我看清了鞋口：刚才看得见鞋垫的地方，现在紧紧裹着一只淡粉袜脚。 石壁上的水还在往下淌。它踩住水痕，一步一步往上走。
-
-【18—24秒｜她终于把重量从我手上移开】
-
-我沿着井沿俯低一点。左边，女子的左鞋还在原处，那只细跟牢牢抵着石面；右边，井里的右鞋已经翻过井唇。两只鞋第一次同时出现在我眼前。
-
-右鞋落在她身边，本该穿鞋的人却还没站到它上面。灯光擦过它后方：连着脚踝的淡粉袜腿仍有长长一截垂在井壁外，越过石唇，在坐石背后连回她屈着的右膝。她把右膝慢慢伸直。那一截过长的小腿贴着湿石往回收，水珠被袜面一路带上井沿。最后，膝盖、脚踝、鞋跟落到同一条承重线上。右鞋跟轻响一下。
-
-我掌心里忽然轻了。 她已经能用双脚站稳，我便想把手抽回来。她却在这一刻收拢手指，扣住了我的右腕。
-
-【24—30秒｜原来她要我扶她下去】
-
-“长老，扶稳。”她靠近我耳边，语气和刚才一样，“底下的路长着呢。”
-
-话说到一半，她已经侧过身。右脚踩上竖直的内壁，细跟先点石，前掌随后压实。左脚离开石台，跟着走下去。她与我错身时，铜坠第二次碰响袈裟搭扣，这次声音由胸前往下掠过。我的布鞋尖擦到井沿，视线被她牵得向黑处一沉。
-
-背后袈裟猛地绷紧。沙僧用空着的左手攥住我，提灯的右手也随身体后撤。暖光滑回石台。女子的手指这才从我腕上松开。
-
-最后一眼，我的僧袖悬在井沿外。人已经走出灯光，下面却听得清清楚楚：右跟一声，左跟一声，她穿齐了那双鞋，正从容地往下走。 第二声的回音刚起，画面截断。
-
-【声音】 全片只用洞风、滴水、衣料、两次铜坠碰扣、细鞋跟点石与湿鞋底受力的声音。女子只说两句。第一次井下鞋跟响起时，把它拍成空鞋撞石也能发出的寻常动静；直到紧随其后的前掌踩实声，观众才意识到底下有一只脚。无旁白、无字幕、无配乐。
 ```
 
 ### Vintage 1970s Hong Kong martial arts film scene
@@ -387,20 +307,6 @@ STYLE: Photorealistic American zombie horror, authentic New York City subway env
 NEGATIVE: Cartoon, anime, obvious CGI, excessive gore, unrealistic movements, inconsistent character appearances, changing outfits, distorted faces, subtitles, text, logos, or watermark. No background music, no narration.
 ```
 
-### A woman walking through a rainy Paris morning
-
-[@Ciri_ai](https://x.com/Ciri_ai/status/2125795679201304780) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2125795679201304780/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2125795679201304780?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
-
-```text
-THE ART OF NOT CARING. ☕🇫🇷
-
-A little elegance, a little chaos, and absolutely no effort.
-
-Created with MAGI-2 at @higgsfield 
-
-Prompt: THE GENTLEWOMAN 02 — THE ART OF NOT CARING. CLIP 2: THE CITY BOWS DOWN. Create the second 15-second cinematic deadpan physical-comedy sequence in the same rainy Paris morning, visually continuous with clip 1. Use the character-sheet image as the strict identity, face, hair, wardrobe and prop reference; same woman, same charcoal-black long coat, dark outfit and boots. Coffee cup stays in her LEFT hand; CLOSED matte-black umbrella stays in her RIGHT hand at all times and never opens. In five elegant, fast, readable vignettes: 1) she rescues a street artist's easel from tipping by nudging its support back into place with the closed umbrella; 2) a paper bag of birdseed slips, scattering pigeons; she calmly rights the bag and guides it back to the owner; 3) a waiter struggles with a wobbling silver serving tray; she catches and steadies the edge using the umbrella handle without taking the tray; 4) at a grand Paris hotel entrance, a suitcase wheel is stuck in a cobblestone gap; she uses the umbrella tip to free it with one precise movement; 5) close-up as she continues walking, finally allowing the faintest satisfied smile, then returns to her perfectly neutral expression. Finish with a doorman giving her a small respectful nod as she passes. Understated visual comedy, believable physics, soft overcast light, wet reflective Paris streets, refined European fashion-film cinematography, smooth tracking and clean cuts. No dialogue, no captions, no text, no hand switching, no umbrella opening, no extra props in her hands.
-```
-
 ### Summer afternoon in a coastal village
 
 [@SimplyAnnisa](https://x.com/SimplyAnnisa/status/2125803088523231600) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2125803088523231600/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2125803088523231600?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
@@ -552,34 +458,6 @@ VISUAL STYLE: Photorealistic macro cinematography, realistic miniature human ana
 AUDIO: Realistic chopping, sizzling eggs, footsteps, utensils clinking, subtle kitchen ambience, and cheerful reactions from the tiny chefs. No narration, no subtitles, no background music.
 
 IMPORTANT: Every scene must connect naturally to the next. Avoid sudden cuts, inconsistent characters, floating objects, exaggerated movements, cartoon visuals, distorted hands, or artificial-looking food. The final result must look like a professionally filmed miniature cooking documentary.
-```
-
-### A winter day in a snowy residential street
-
-[@Ciri_ai](https://x.com/Ciri_ai/status/2125844812167569730) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2125844812167569730/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2125844812167569730?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
-
-```text
-Just another winter day through her camera roll.
-
-Created with MAGI-2 at @higgsfield 
-
-Prompt: Create a 30-second, 1080p ultra-realistic personal home-video of a naturally pretty young Korean woman in her early 20s, with straight black hair in two loose low pigtails, wearing a thick red knit beanie, a cream puffer jacket, a gray wool scarf, dark jeans, and brown winter boots. She carries a paper cup of hot cocoa.
-
-Start immediately with her stepping out of her front door into fresh snowfall. She pulls her scarf up, turns to the camera, smiles, and says, "It snowed overnight!" She walks down a quiet residential street, boots crunching in untouched snow. Partway down, she glances at the person holding the camera, laughs, and says, "Stop filming me, it's so early!" She holds her cocoa toward the lens like a toast.
-
-She stops at a parked car, wipes snow off the side mirror with her glove, and writes a small heart on the frosted window. Then she pauses. For about three seconds she stands still, looking up at the falling snow, breath steaming, a soft smile on her face, with only quiet ambience. The camera lingers on her.
-
-She scoops a handful of snow, packs it into a ball, and tosses it at a bare tree. It misses, and she pouts at the camera. She tries again and hits the trunk, and a clump of snow drops from a branch onto her head. She shrieks, shakes it off, laughs, and says, "Okay, I deserved that!"
-
-As she turns back toward home, she notices a single small red mitten sitting on a fence post. She picks it up, looks at it, then at the camera, and says, "Wait... whose is this?" She sets it back carefully on the post.
-
-Finally, at her gate, she turns to the camera with red cheeks and a runny nose, sniffs, waves, and says, "Okay, see you! Bye!" She goes inside, and the recording abruptly cuts to black.
-
-**Visual style:** Raw early-2000s handheld DV camcorder footage, soft overcast winter morning light, slightly overexposed snow, imperfect framing, camera shake, autofocus hunting on falling snowflakes, faded cool-toned colors, mild digital noise, a brief fogged lens when she steps outside, and realistic movements.
-
-**Audio:** Muffled snowy neighborhood ambience, soft wind, crunching footsteps, a distant dog barking, a faint camera-holder chuckle off-screen, and perfectly synchronized casual English dialogue. No background music.
-
-Maintain identical facial features, clothing, hairstyle, and body proportions throughout. Keep every interaction and object physically realistic.
 ```
 
 ### A zombie horror sequence on a subway
@@ -890,6 +768,34 @@ Diegetic sound only and absolutely no background music, not even at the end: tra
 #AI短剧 #AI视频 #MGIA  #剧情反转
 ```
 
+### Girl changing seasons with her heart pendant
+
+[@TGBA2023](https://x.com/TGBA2023/status/2127383210438918588) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2127383210438918588/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2127383210438918588?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
+
+```text
+Prompt Share ✨
+
+A Smile Away from Spring 🤍
+
+Her feelings change her world through the heart pendant she wears. A little sadness brings snow, a shy smile wakes the blossoms and laughter fills the garden with sunshine.. 
+Her little raven stays close, loving her through every season 🤗
+Prompts are below #AZ8 #zumi Magi-2
+```
+
+### Turning white shirts pink and asking for dinner
+
+[@Kiber_Alla](https://x.com/Kiber_Alla/status/2127559539738415615) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2127559539738415615/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2127559539738415615?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
+
+```text
+She turned all his white shirts pink.
+He asked for two dinners. 🩷
+
+Made with @YouArtStudio  MAGI-2.
+Prompt below 👇
+
+#youart #youartcpp
+```
+
 <a id="music-video"></a>
 
 ## Music videos
@@ -1129,115 +1035,6 @@ Tiny skateboard wheel rolling, wooden tabletop rattles, blueberry impact, sharp 
 #MAGI2 #Higgsfield
 ```
 
-### Anime style Bangkok night street food market
-
-[@studio_oneroom](https://x.com/studio_oneroom/status/2125779677528863023) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2125779677528863023/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2125779677528863023?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
-
-```text
-MAGI-2、やっぱ凄いです！
-
-私はこのプロンプトで何回もバンコクの屋台の動画を生成していますけど、トップでベルでいいです。
-
-プロンプトはちゃんと効いていますし
-絵柄も綺麗に出ています。
-
-1080pだから綺麗だってのはあるでしょうけど。
-それにしても1080pでこのクオリティでこのコスト。
-
-契約者だけかもしれませんが、今、Higgsfieldで無料生成2回分もらえます。
-
-Created with MAGI-2 at Higgsfield
-
-プロンプト
-----------
-東南アジアの夜の屋台街を舞台にした青年向けアニメ映画の傑作。
-手描きセルアニメ、シャープで精密な線、彩度を抑えたティール＆グレーのカラーグレーディング、深いシャドウ、細かいフィルムグレイン。
-BGMなし、セリフなし、環境音あり。
-フルサイズ換算24mm F1.4の広角レンズで撮ったような浅い被写界深度とボケ感。手前の前ボケは大きく柔らかく、背景は自然に溶ける。
-# 制約
-すべてのカットで画角・アングル・焦点距離を変えて単調にしない。
-画質が粗い場合はリファレンスとして画像を一から作り直すこと。
-汗は常に微細な小さい粒。大きな雫は描かない代わりに、肌全体が薄い艶の膜をまとって光る。
-# 登場人物
-## 店主の女性 
-@Image1
-20代前半のタイ人女性。褐色の日焼けした肌、黒髪を低い位置でお団子にまとめ後れ毛が頬にかかる。落ち着いた集中した表情。薄いグレーのタンクトップ一枚だけを素肌に着ており、屋台の熱気の汗で湿った薄い布が体の自然な線に素直に沿っている。下はデニムのショートパンツ。エプロンはしていない。引き締まった腕、微細な汗で薄く光る首筋と鎖骨。
-# 情景
-夜のバンコクの屋台街。露店が軒を連ね、それぞれの裸電球が暖色の光の玉を作り、湯気が立ちのぼる。彼女のカオマンガイ屋台のガラスケースには黄金色の茹で鶏が鉄フックで吊られ、大鍋からは常に湯気が立つ。カウンターの下には食材の入ったカゴが並ぶ下段の棚がある。周囲には古びたショップハウス、絡み合う電線、ネオン看板、人波。
-位置関係：カメラは基本的に通り側から屋台を見る。彼女はカウンターの奥。屋台の正面の通りを人とトゥクトゥクが行き交う。
-料理の定義：カオマンガイの皿に載るのは、艶のあるライス、骨のない鶏むね肉の薄いスライス、きゅうりの薄切り、仕上げに飾るパクチーの葉一枝だけ。タレは親指ほどの小さな容器ひとつで別添え。
-照明：主光源は屋台の裸電球ひとつ。暖色の光が彼女の肌と手元を照らし、周囲の街は冷たいティールブルーの夜に沈む。
-奥行き構成：前景・中景・遠景を明確に分離すること。前景に通行人・湯気・ガラスケースの縁、中景に彼女と屋台、遠景に街のネオンのボケ。
-# シーン
-夜市の熱気の中で働く女性の肌の質感と、一皿のカオマンガイができるまでの調理を交互に描く。しゃがんで取ったパクチーが、最後に完成した皿に飾られる。
-cut1:
-Bロール。夜の屋台街の情景。軒を連ねる露店の裸電球が暖色の光の列を作り、あちこちの鍋から湯気が立ちのぼる。手前を通行人のシルエットが大きくボケて横切り、奥のネオンと電線が夜に沈む。
-環境音：屋台街全体のざわめき、遠い調理の音。
-cut2:
-バストショット、斜め横から。彼女が手の甲で額を軽く拭う。微細な汗が肌に薄い艶の膜として光り、タンクトップの胸元と鎖骨のラインに電球の光が落ちる。湯気が肌の前を薄く流れる。
-環境音：屋台の喧騒、油と湯気の音。
-cut3:
-首筋から鎖骨のエクストリームクローズアップ。カメラと彼女の間、屋台の正面の通りをトゥクトゥクが右から左へ走り抜け、ヘッドライトの光が一閃、首筋と鎖骨に散った無数の微細な汗の粒をきらめかせて通り過ぎる。
-環境音：甲高いエンジン音が迫って抜ける。
-cut4:
-ガラスケース越しの手元クローズアップ。手前に吊るされた黄金色の茹で鶏が大きくボケて画面の右1/3を占め、その隙間の奥にシャープなフォーカスで、包丁が骨のない鶏むね肉をトントンと一定のリズムで薄切りにしていく。
-環境音：包丁がまな板を叩くリズミカルな音。
-cut5:
-超ローポジション、地面スレスレのインサート。夜市の濡れた路面、屋台の灯りが反射する中を、サンダルの足元が前カットの包丁と同じリズムで次々と画面を横切っていく。奥にはボケた屋台の光の列。
-環境音：ぺたぺたと刻まれる足音、雑踏。
-cut6:
-真上からの俯瞰、手元。前カットと同じリズムで、包丁がきゅうりを斜めの薄切りにスッスッと刻む。瑞々しい緑の断面がまな板に扇状に広がっていく。
-環境音：きゅうりを切る軽快な音。
-cut7:
-通り側の低いカメラ位置、額縁構図。彼女がカウンターの奥でしゃがみ込むと、カウンター下の棚の隙間越しに、俯いた顔と汗ばんだ胸元がのぞく。下段のカゴからパクチーの束を掴む。手前の棚の縁が画面を額縁のように区切る。
-環境音：カゴが擦れる音、くぐもった雑踏。
-cut8:
-ローアングル。パクチーの束を手に立ち上がる彼女を、カメラが下からティルトアップで追う。ショートパンツの太ももから腰、湿ったタンクトップ、微細な汗で光る鎖骨、そして顔へと順に光が移っていく。
-環境音：屋台の喧騒が戻る。
-cut9:
-ローアングルのバストショット、やや逆光。背景は夜空と絡み合う電線、頭上の裸電球。彼女が金属のコップの氷水をぐっと呷る。喉が動き、電球の光が顎から首筋のラインを縁取る。コップの結露が指を濡らす。
-環境音：氷がコップの中で鳴る音。
-cut10:
-Bロール。ローアングルの屋台街の情景。連なる露店の庇と裸電球の列を見上げる構図。電球の光の中を湯気が横切り、その上に絡み合う電線とネオン看板、ティールブルーの夜空。
-環境音：ざわめき、どこかの鍋の煮立つ音。
-cut11:
-真上からの俯瞰。白い平皿に盛られた艶のあるライスの上に、骨のない鶏むね肉の薄いスライスだけが扇状に並べられていく。皿の上にはライスとスライスした鶏のみ。
-環境音：鶏をライスに載せる微かな音。
-cut12:
-手元のクローズアップ。皿の縁に沿ってきゅうりの薄切りを並べ、親指ほどの小さなタレの容器をひとつだけ横に添え、最後にパクチーの葉を一枝そっと載せる。
-環境音：小さな容器が皿に触れる音。
-cut13:
-仕上げのミディアムショット。湯気がレンズ前を大きく横切り、その向こうで彼女が完成した皿をカウンターにそっと置く。裸電球の光が皿の湯気と、彼女の首筋から鎖骨のラインを縁取る。背景に電線とネオンの夜がボケて広がる。
-環境音：皿がカウンターに置かれる音、街のざわめき。
-```
-
-### An anime showdown over the last dinner roll
-
-[@airina_xyz](https://x.com/airina_xyz/status/2125789673348034738) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2125789673348034738/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2125789673348034738?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
-
-```text
-The final Thanksgiving dinner roll deserves an epic anime showdown.
-
-This test explores synchronized character actions, dynamic perspectives, consistent eyelines and the contrast between action choreography and deadpan comedy.
-
-Created with MAGI-2 at Higgsfield.
-
-Prompt:
-
-Style: High-energy hand-drawn action anime
-20-second spectacular hand-drawn anime comedy. Two adult siblings, a woman with short black hair wearing a burgundy sweater and a man with messy brown hair wearing a green sweater, notice the final golden dinner roll at the Thanksgiving table. Treat their competition with the intensity of an epic anime confrontation.
-00:00–00:02: Extreme close-up of a single golden dinner roll beneath a dramatic shaft of light.
-00:02–00:04: Split-screen close-up of both siblings' eyes widening simultaneously.
-00:04–00:06: Dynamic low-angle shot as both reach toward the breadbasket.
-00:06–00:08: Slow-motion close-up of their fingertips approaching the roll from opposite directions.
-00:08–00:10: Overhead shot with dramatic anime speed lines surrounding the table.
-00:10–00:12: Their fingers almost touch the roll.
-00:12–00:14: A third hand calmly enters the frame and takes it.
-00:14–00:17: Reverse shot revealing their cheerful grandfather casually eating the roll.
-00:17–00:20: Both siblings stare in complete disbelief as he asks, "What?"
-Maintain identical anime character designs, coherent hand positions, table geography and screen direction. Elaborate action framing, exaggerated anticipation and an abrupt comedic contrast. SFX: dramatic whooshes, heartbeat, bread crunch and synchronized dialogue. No music.
-```
-
 ### Steampunk clock tower adventure with animal companions
 
 [@sebatheepan](https://x.com/sebatheepan/status/2125915609288335391) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2125915609288335391/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2125915609288335391?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
@@ -1433,6 +1230,17 @@ It's crazy how far AI animation has come 🤯
 This 41-second short took just two MAGI-2 generations on Renoise, from $0.033/sec.
 
 Prompt below ⤵️
+```
+
+### Eighties OVA style anime action sequence
+
+[@Iancu_ai](https://x.com/Iancu_ai/status/2127611809943450073) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2127611809943450073/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2127611809943450073?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
+
+```text
+80s OVA prompt drop 📼
+Here's the MAGI-2 side of my comparison, full 30s at 1080p.
+20 shots in one prompt: drone swarm, thrown pistol, beam sword clash.
+Full prompt below 👇
 ```
 
 <a id="action"></a>
@@ -1647,36 +1455,6 @@ HUD: Consistent circular mini-map bottom-left, cash counter top-right, wanted st
 VISUAL QUALITY: Premium AAA gameplay graphics, realistic character animations, believable NPC behavior, detailed vehicles, dynamic lighting, ray-traced reflections, natural movement, and seamless scene transitions.
 
 Make it feel like actual uninterrupted gameplay footage, not a slideshow or collection of cinematic clips. No character morphing, outfit changes, duplicated characters, unnatural physics, or artificial-looking environments. Preserve Jamie’s identity in every scene.
-```
-
-### Superhero armor reveal during a chaotic city escape
-
-[@Gwsubsa](https://x.com/Gwsubsa/status/2125923182934639071) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2125923182934639071/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2125923182934639071?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
-
-```text
-a chaotic city escape to a superhero armor reveal.
-
-Pushing MAGI-2 through a cinematic sequence featuring character consistency, mechanical armor transformation, dynamic camera movement, and large scale visual effects.
-
-Created with MAGI-2 at Higgsfield.
-
-Prompt :
-Create a 15-second ultra-cinematic superhero action sequence in widescreen 16:9, featuring exclusively the person from the uploaded reference photo. Preserve the person's facial identity, facial structure, and recognizable appearance consistently throughout the video. High-end photorealistic CGI, blockbuster action-film quality, dynamic camera movement, realistic destruction, dramatic lighting, and seamless action continuity. No dialogue, subtitles, text, or logos.
-SCENE AND ACTION TIMELINE:
-0:00–0:03 — EXPLOSIVE ENTRANCE
-On a modern elevated highway in a gray urban city, the protagonist bursts forward through a massive explosion, black smoke, flying debris, and sparks. The camera tracks close from a low FPV angle, skimming broken pavement and rubble before rapidly rising toward the protagonist. The protagonist sprints through the destruction, leaping over cracks and sliding past flying debris. Silver-black mechanical armor rapidly assembles over the legs, arms, chest, and back while glowing red energy lines pulse across the armor.
-0:03–0:05 — ARMOR TRANSFORMATION
-The protagonist suddenly looks upward as the helmet mechanically snaps shut, seamlessly transforming into a fully armored superhero. Large black mechanical wings unfold explosively from the back, illuminated by flowing red circuitry. A giant gray monster emerges from the smoke ahead, smashing the pavement and sending debris into the air. The protagonist immediately charges toward it.
-0:05–0:08 — HIGH-SPEED COMBAT
-The camera follows in an aggressive FPV tracking shot, diving beneath an overturned vehicle and bursting back into the action. The protagonist dodges a wave of debris with a sideslide, then delivers a rapid combination of elbow strikes, knee strikes, spinning kicks, and flying kicks against the monster. Every impact produces red energy sparks. The mechanical wings flex, fold, and sweep like blades, leaving vivid red energy trails during rapid movement.
-0:08–0:10 — DEVASTATING IMPACT
-A brief cinematic slow-motion moment: the protagonist delivers a powerful punch directly into the monster's chest. A massive circular shockwave pushes away dust, rubble, sparks, and glass fragments. Time briefly slows as debris floats in the air, then suddenly returns to full speed as the monster is hurled backward through a roadside glass building facade.
-0:10–0:12 — FANTASY BATTLEFIELD
-The city street transforms momentarily into a surreal red-black battlefield. Shattered skyscrapers, overturned vehicles, floating glass, broken streetlights, swirling smoke, and glowing red cracks fill the environment. The protagonist flies between floating debris using fully deployed mechanical wings. The monster launches a powerful attack; the protagonist blocks using the mechanical wings, red electrical arcs crackling across their surface, then counterattacks with a powerful airborne kick that sends the monster tumbling through the floating wreckage.
-0:12–0:14 — FINAL ENERGY STRIKE
-Close-up of the protagonist's armored face, red light reflecting across the helmet and eye area. Energy rapidly gathers in the palm. Back thrusters ignite, creating a brilliant red flame trail as the protagonist charges forward through suspended glass shards. A brief slow-motion pass through the debris transitions into a rapid cinematic zoom following a concentrated red energy beam fired directly at the monster. The beam hits, producing a massive circular shockwave that shatters the surreal battlefield back into the real city street.
-0:14–0:15 — HEROIC ENDING
-The monster disappears into distant smoke as the destruction settles. The protagonist lands firmly in the center of the shattered elevated highway, facing away from the camera, wings fully extended. R…
 ```
 
 ### Storm of the black tide sea adventure
@@ -1946,6 +1724,95 @@ Prompt Share Magi-2 :
 tested on @YouArtStudio
 ```
 
+### Fashion brand creative director arrives at Armani Hotel Milano
+
+[@PrometheanAIX](https://x.com/PrometheanAIX/status/2127795019645915586) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2127795019645915586/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2127795019645915586?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
+
+```text
+Ignore the standard advice to “pick a lane.”
+
+Build an idea whose sole identity is radical curiosity: pivoting from topic to topic based purely on whatever sparks wonder in that moment.
+
+Which idea are you trying first?
+
+➜ Video Prompt:
+
+Milan — The Next Collection
+
+Model: MAGI-2 | Higgsfield
+
+Duration: 30 seconds
+
+Location: Milan, Italy — Armani Hotel Milano
+Time: Evening
+
+Character: An international fashion brand's creative director attending an exclusive industry presentation to secure executive approval for an upcoming fashion campaign.
+
+Scene 1 | 0–4s — Arrival at Armani Hotel Milano
+Starting from the reference image, Man 1 walks through the elegant hotel entrance surrounded by exquisitely dressed fashion industry professionals. Illuminated Armani Hotel Milano signage, dark polished stone, smoked glass and sophisticated architectural lighting.
+
+Signature camera move 1: A fluid, sweeping 180-degree camera arc from his front three-quarter angle to the opposite side while moving alongside him. Cinematic foreground parallax as guests pass between the camera and protagonist. He surveys the room with composed confidence.
+
+Scene 2 | 4–7s — Professional Connections
+
+Inside the minimalist luxury hotel lobby, he greets an exceptionally beautiful female fashion executive with a handshake. Genuine smiles, direct eye contact and understated professional familiarity.
+Woman 1: “Good to see you.”
+
+Man 1: “I'm so glad you could make it.”
+
+Scene 3 | 7–11s — Collection Preview
+
+Inside a private presentation suite, he reviews luxury garments, fabric samples and campaign mood boards with two fashion designers. One designer presents a fabric sample while Man 1 examines its texture thoughtfully.
+Man 1: “This is exactly the direction we need.”
+
+The designers exchange approving expressions.
+
+Scene 4 | 11–15s — Final Preparations
+
+He discusses the collection with an exquisitely beautiful female fashion model while a stylist makes final adjustments to her elegant avant-garde outfit.
+
+Man 1: “How does it feel?”
+Woman 2: “I love the silhouette.”
+
+He nods with a subtle, satisfied smile.
+
+Scene 5 | 15–19s — Private Runway Presentation
+
+An intimate runway presentation unfolds before an exclusive audience of fashion executives. Beautiful models showcase sophisticated contemporary Italian designs.
+
+Signature camera move 2: A cinematic low-angle tracking shot alongside a passing stunningly beautiful runway model, aged 19, smoothly rising and sweeping toward Man 1 seated in the front row. Finish with a controlled push-in and rack focus onto his face as his expression shifts from intense concentration to understated satisfaction.
+Scene 6 | 19–23s — The International Campaign
+
+He stands beside a distinguished senior fashion executive reviewing campaign imagery on a tablet. Warm architectural lighting, bronze accents and expansive windows overlooking Milan at night.
+
+Man 2: “Are we ready for the international launch?”
+
+Man 1: “Absolutely.”
+
+Confident eye contact and subtle affirmative gestures.
+
+Scene 7 | 23–27s — The Approval
+The senior executive extends his hand.
+
+Man 2: “Let's move forward then.”
+
+Man 1: “Excellent.”
+
+They shake hands. Man 1 displays a genuine expression of professional achievement, restrained excitement and relief. The female executive beside them smiles approvingly.
+Scene 8 | 27–30s — The Evening Continues
+
+Fixed camera positioned in an elegant hotel corridor. Man 1 and Woman 1 walk toward the camera, continuing their conversation with relaxed expressions.
+
+As he passes, he briefly looks directly into the camera and gives a natural, confident smile before returning his attention to his colleague.
+
+Hard cut to black.
+
+Photography & Cinematography
+
+Ultra-photorealistic footage captured on a professional-grade cinema camera with premium cinematic lenses. Exceptional composition, controlled depth of field, organic focus transitions, cinematic foreground layering and natural motion blur.
+Match the reference image's luxury editorial photography…
+```
+
 <a id="comparison"></a>
 
 ## Tests & comparisons
@@ -1974,29 +1841,6 @@ prompt 👇
 给我看的心疼死了！！找我！那个渣男不要也罢！！
 Prompt 👇🐾：
 （第一段：seedance2.5; 第二段：MAGI-2；）终于出来个能打的视频模型了！！
-```
-
-### Character generation using Seedance and MAGI-2
-
-[@bywind_art](https://x.com/bywind_art/status/2125613368514093279) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2125613368514093279/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2125613368514093279?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
-
-```text
-好想要一个这样的女朋友啊！！
-Prompt 👇📷： （第一段：seedance2.5; 第二段：MAGI-2；）稍微差一点意思但是也很好！！
-```
-
-### A kite transforming across different art styles
-
-[@Dheepanratnam](https://x.com/Dheepanratnam/status/2125658296052813844) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2125658296052813844/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2125658296052813844?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
-
-```text
-One prompt, one 30-second take, no cuts. 
-Charcoal → watercolor → stained glass → 70s film → a real rooftop at dusk, and the kite never changes shape or color through any of it. 
-
-Created with MAGI-2 on @Higgsfield, 1080p straight out.
-
-I gave it five timestamps and five looks. It gave me one continuous shot that changes art style every six seconds and keeps the subject locked the whole way. 
-Prompt in the comments 👇
 ```
 
 ### Cross-model benchmark test using same prompt
@@ -2277,6 +2121,22 @@ Audio: only his voice, intimate and close-miked, shaky breathing, a sniff near t
 Performance: understated and restrained, tiredness turning into bitterness, then quietly breaking. Subtle micro-expressions, tears welling but not falling, no exaggerated gestures.
 ```
 
+### NYC vlog comparison between Magi-2 and Seedance
+
+[@CruiseAi_](https://x.com/CruiseAi_/status/2127344584556433777) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2127344584556433777/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2127344584556433777?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
+
+```text
+MAGI-2 ($2.40) 🆚 Seedance 2.5 ($22.16) 💸
+30s NYC vlog in 1080p. 9x price gap.
+
+MAGI-2: Real coffee pour. 
+Seedance 2.5: Nailed the street shot. 
+
+Who wins for you? 
+
+Prompt below👇
+```
+
 <a id="showcase"></a>
 
 ## Model showcases
@@ -2306,19 +2166,6 @@ I even forgot to post today, as I got lost in it... 😆
 More coming up, stay tuned.
 
 Prompt below 👇
-```
-
-### Character closeup test generated with high permissiveness
-
-[@liyue_ai](https://x.com/liyue_ai/status/2125766739430650064) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2125766739430650064/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2125766739430650064?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
-
-```text
-卧槽，MAGI-2是真慷慨👍
-这人物角色和特写镜头，要是用Seedance 2.5估计就不给过了。
-
-而且价格是真便宜，才0.05元/秒，是Seedance 2.5的1/10。
-
-人物角色和提示词如下：
 ```
 
 ### Emoji based text to video test
@@ -2411,35 +2258,6 @@ IMPORTANT:
 Preserve the exact same facial identity throughout. No face morphing, no character changes, no anime, no illustrations, no CGI appearance, no artificial beauty filters, no sudden scene transitions, no subtitles, no captions, no logos, no watermarks. The final close-up must feel natural and emotionally intimate.
 ```
 
-### A muscular demon deity in dark void
-
-[@Refiner_Studio](https://x.com/Refiner_Studio/status/2125984923337318903) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2125984923337318903/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2125984923337318903?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
-
-```text
-MADE WITH MAGI-2 FOR @YouArtStudio
-
-PROMPT (#1 -15 secs ) [#2 in comments]:
-16:9 widescreen, stylized 3D cinematic animation, dark high-contrast lighting.
-
-Scene: A single tall, lean, hyper-muscular demon-deity stands center-frame in a dark ash-filled void, occupying the central third of the frame, with clean empty dark space above his head. At the far left and far right edges, two massive towering pyres of roaring fire burn vertically from the bottom edge of the frame to the top edge, casting flickering orange light and rising embers. Camera completely static, no zoom.
-
-Core effect: his skin and texture change constantly on every jerky movement, flipping between two forms: (  ) pink brain-tissue skin with glowing cyan veins and golden flame crown, and (  ) charred dark volcanic skin with glowing red ember cracks, dark bronze bracers and rising smoke. Only surface texture, color and glow change. His silhouette, height and face structure stay locked. Use two mechanics only: instant one-frame flips and ember-wave sweeps.
-
-Movement: grotesque, unnatural, demonic, stop-motion-like. He balances on ONE leg the entire time, facing front or three-quarter, never turning his back. He contorts into the most awkward, unsettling poses: knee twisted inward, torso folded sideways, head tilted at an extreme angle, arms hyperextended, fingers splayed like a spider, shoulders hunched crab-like. Speed varies wildly: ultra-rapid bursts of 5-6 poses in one second, then slow, eerie, almost smooth warping drags, then sudden dead stops. He drifts a step left and right between the pyres on his one leg.
-
-0-3s: Pink form. Slow eerie drag into a folded-torso pose, head tilting sideways. Then an ultra-rapid burst of four poses, skin strobing pink and charred on each snap, ending in an ember wave that locks him charred.
-
-3-6s: Dead stop. Spider-finger twitch. Slow drag as his arms stretch out hyperextended, then an instant flash to pink and a violent snap into an inward-knee crouch. Hop-lurch left.
-
-6-9s: Slow smooth sway, head tilted far over, then a sudden three-pose jerk burst (hunched crab pose, arm whip toward camera, shoulder judder). Skin flips on every pose. Splits half pink half charred once, then snaps fully charred.
-
-9-12s: Fastest section. Six rapid staccato contortions in about two seconds, skin strobing, hop-lurch right, then back to center. Abrupt dead freeze.
-
-12-15s: One long slow eerie drag into a twisted, fierce one-legged pose facing camera. A final ember wave locks him fully charred, red eyes burning through smoke. Holds nearly frozen with tiny finger twitches, pyres roaring.
-
-Audio: roaring fire, sharp snaps and air whips on each jerk, ember crackle on each skin shift.
-```
-
 ### Steampunk daily challenge video creation
 
 [@minuitIA](https://x.com/minuitIA/status/2126392321587720222) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2126392321587720222/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2126392321587720222?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
@@ -2490,4 +2308,48 @@ Use realistic AAA open-world game graphics, a consistent character, vehicles and
 No real-world camera shots outside the gaming screen, no unnecessary transitions or unrelated scenes, no distorted vehicles, faces, hands or objects, no random UI changes, no flickering and no visual glitches. No game logos, watermarks or copyrighted character likenesses.
 
 The final result must look like an authentic PC gaming livestream recording, not a cinematic movie about someone playing a game. The streamer appears only inside the small facecam overlay on the right side.
+```
+
+### Camera flying through eight Three.js worlds
+
+[@MengTo](https://x.com/MengTo/status/2127357072467710285) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2127357072467710285/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2127357072467710285?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
+
+```text
+Ok this is kind of wild.
+
+I flew one camera through 8 of my three.js worlds. For $0.68.
+
+Just found Vivix W1.2. I gave it the first and last frame of each clip and it invented the portals. Quality at this price is insane.
+
+2K where MAGI-2 stops at 1080p, 81% cheaper, about 9x faster in Vivix's test. At $0.015 a second I tried one shot four ways.
+
+Prompt:
+"One unbroken camera move, 5 seconds, no cuts. Start in [world A] on the first frame. Fly into [a screen, fire, the sun, water]. It fills the frame and becomes [world B] on the last frame. Fast dolly, motion blur, cinematic."
+
+Try it from @VivixLabs_HQ: https://platform.vivix.ai/r/RZfJmE3L
+
+https://x.com/vivixlabs_hq/status/2126380451220926918
+```
+
+### A puppy playing in the first snow
+
+[@Kiber_Alla](https://x.com/Kiber_Alla/status/2127589292276895886) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2127589292276895886/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2127589292276895886?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
+
+```text
+Still testing MAGI-2 ❄️ This time: first snow and a puppy 🐶
+
+#OpenArt #madewithOpenArt @openart_ai
+Prompt below 👇
+```
+
+### Video generation showcase using MAGI-2
+
+[@0kncn](https://x.com/0kncn/status/2127750955588571286) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2127750955588571286/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2127750955588571286?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
+
+```text
+magi-2'yi neden kimse konuşmuyor anlamıyorum
+
+sand ai'ın yeni modeli, bu videoyu 75 krediye çıkardı. ben mi abartıyorum yoksa herkes mi kaçırıyor
+
+denemek isteyenler için prompt yorumlarda👇
 ```
