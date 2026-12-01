@@ -5453,24 +5453,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/magi-2/2125947103574913497"
  },
  {
-  "id": "2125947516260844019",
-  "title": "Three robots serving a customer at night",
-  "title_zh": "三台机器人在雨夜服务顾客",
-  "category": "short-film",
-  "author": {
-   "handle": "CurieuxExplorer",
-   "name": "Dev Khanna"
-  },
-  "postUrl": "https://x.com/CurieuxExplorer/status/2125947516260844019",
-  "createdAt": "2026-11-26T13:39:20.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/magi-2/2125947516260844019/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/magi-2/2125947516260844019/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/magi-2/2125947516260844019"
- },
- {
   "id": "2125947933606711714",
   "title": "Moody blue-lit fashion sequence",
   "title_zh": "情绪化蓝光时尚序列片段",
@@ -6180,6 +6162,24 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/magi-2/2126183644649697303/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/magi-2/2126183644649697303"
+ },
+ {
+  "id": "2126184516800897482",
+  "title": "A battle between two warriors",
+  "title_zh": "两位战士之间的激烈战斗",
+  "category": "comparison",
+  "author": {
+   "handle": "vproject26",
+   "name": "@vq020111"
+  },
+  "postUrl": "https://x.com/vproject26/status/2126184516800897482",
+  "createdAt": "2026-11-27T05:21:06.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/magi-2/2126184516800897482/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/magi-2/2126184516800897482/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/magi-2/2126184516800897482"
  },
  {
   "id": "2126243684354068810",
