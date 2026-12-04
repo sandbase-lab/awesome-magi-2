@@ -2,7 +2,7 @@
 
 English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../README.md)
 
-82 MAGI-2 videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with MAGI-2 on SandBase Lab. New to prompting MAGI-2? Start with the [prompt guide](prompt-guide.md).
+84 MAGI-2 videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with MAGI-2 on SandBase Lab. New to prompting MAGI-2? Start with the [prompt guide](prompt-guide.md).
 
 Each entry quotes the creator's post as published on X. Some posts put the prompt in a reply or behind a link, so open the post on X to read the full thread. Posts keep the creator's language.
 
@@ -10,9 +10,9 @@ Each entry quotes the creator's post as published on X. Some posts put the promp
 - [Music videos](#music-video) (1)
 - [Anime](#anime) (8)
 - [Action](#action) (12)
-- [Ads](#ad) (6)
-- [Tests & comparisons](#comparison) (18)
-- [Model showcases](#showcase) (10)
+- [Ads](#ad) (8)
+- [Tests & comparisons](#comparison) (17)
+- [Model showcases](#showcase) (11)
 
 <a id="short-film"></a>
 
@@ -777,93 +777,6 @@ LOCATION: Bottle-green café storefront, striped awning without lettering, marbl
 ACTION: 0–1.5s: [HERO] walks frame-LEFT to frame-RIGHT in full profile, camera tracks at his pace. The couple eat and laugh. 1.4s: without looking or slowing, he pierces the hanging cloth corner with the umbrella tip. 2–3s: cloth drags sideways, pulling plates, cups, teapot and wine glasses off the table; everything crashes onto the pave…
 ```
 
-### A cinematic day at MIT university
-
-[@PrometheanAIX](https://x.com/PrometheanAIX/status/2127341885928726750) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2127341885928726750/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2127341885928726750?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
-
-```text
-Cambridge, Massachusetts | A Day at MIT
-
-Every city has stories waiting to be told.
-
-Sometimes the most interesting stories are found in people's everyday lives, their ambitions and the things they're passionate about.
-
-➜ Video Prompt:
-
-MAGI-2 Video | 30 Seconds
-
-Photography & Cinematography
-
-Hyper-realistic cinematic university lifestyle film shot on a professional-grade ARRI Alexa 35 with 35mm and 50mm cinema lenses. Natural lighting, realistic skin texture, visible pores, accurate anatomy and believable physics. No plastic skin or artificial facial expressions.
-
-Maintain the protagonist's exact facial identity, hairstyle, glasses, outfit and physical proportions from the reference image.
-
-Use hard cuts, varied camera angles, natural handheld movement, environmental wide shots and intimate close-ups. Authentic documentary-style cinematography.
-
-Scene 1 | 0–3 seconds — Morning on Campus
-Starting from the reference image, he walks through MIT's campus carrying his backpack and laptop. Students pass naturally in both directions beneath the trees.
-
-Opening location subtitle: “Cambridge, Massachusetts - MIT”
-
-Subtitle design instructions: Poppins Semi-Bold, white text on a dark #17212B background at 60% opacity, rounded corners, bottom-center. Display for two seconds. No subtitles in subsequent scenes.
-
-Scene 2 | 3–6 seconds — Graduate Seminar
-
-Inside a university classroom, he sits among graduate students, taking notes on his laptop before raising his hand to contribute to an academic discussion.
-Scene 3 | 6–10 seconds — Teaching
-
-He teaches undergraduate students from the front of a large, tiered lecture hall, explaining a technical diagram on a chalkboard.
-
-Man 1: “What happens when we introduce another variable?”
-A student raises her hand as he turns toward her.
-
-Scene 4 | 10–13 seconds — Research Laboratory
-
-He adjusts equipment on a laboratory workbench while monitoring experimental data on a computer. A close-up captures his concentrated expression as he examines the results.
-
-Scene 5 | 13–16 seconds — Research Collaboration
-
-He discusses experimental results with two colleagues around a large monitor displaying data visualizations.
-Woman 1: “That's different from our previous run.”
-
-Man 1: “Let's compare the datasets.”
-
-Natural gestures and thoughtful expressions.
-Scene 6 | 16–19 seconds — Independent Research
-
-A side-angle tracking shot captures him working at his laptop, reviewing research papers, corresponding with colleagues online and documenting experimental findings.
-
-Scene 7 | 19–22 seconds — Library Stacks
-
-He walks between tall bookshelves inside an MIT library, scanning book spines before selecting an academic textbook. He opens it and briefly examines a page.
-
-Scene 8 | 22–25 seconds — Academic Discussion
-
-He stands beside a whiteboard with another graduate researcher, exchanging ideas and sketching a technical concept. Their conversation is animated but natural.
-Scene 9 | 25–30 seconds — Leaving Campus
-
-Fixed, stationary camera at eye level along a campus pedestrian walkway in warm late-afternoon sunlight.
-
-He and a colleague walk toward the camera, engaged in relaxed conversation.
-Man 2: “Meet tomorrow at the lab?”
-
-Man 1: “Yeah, I'll have the results by then.”
-
-He smiles naturally as he passes beside the camera, continuing his conversation without stopping or acknowledging the camera.
-The camera remains completely stationary.
-
-Hard cut to black.
-
-Realism & Performance
-The protagonist remains visible in every scene. No rear-facing shots. Natural walking mechanics, independent body movements, subtle facial expressions and accurate conversational lip synchronization.
-
-Every supporting character has distinct facial features, hairstyles, clothing and mannerisms. No twinning, duplicated people, synchronized gestures or identical movements.
-
-All dialogue is spoken in natural conversational American English. No exaggerated acting or yelling.
-
-Authentic environmental audio: campus conversations, footsteps, classroom…
-```
-
 ### Girl changing seasons with her heart pendant
 
 [@TGBA2023](https://x.com/TGBA2023/status/2127383210438918588) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2127383210438918588/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2127383210438918588?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
@@ -964,20 +877,6 @@ Supporting characters must have distinctly different facial features, hairstyles
 All characters speak natural, conversational English with accurate lip synchronization, subtle gestures and authentic emotional expressions.
 
 Authentic Japanese signage without gibberish. Natural environmental audio, conversations, camera shutters, footsteps and passing traffic. No background mu…
-```
-
-### Turning white shirts pink and asking for dinner
-
-[@Kiber_Alla](https://x.com/Kiber_Alla/status/2127559539738415615) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2127559539738415615/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2127559539738415615?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
-
-```text
-She turned all his white shirts pink.
-He asked for two dinners. 🩷
-
-Made with @YouArtStudio  MAGI-2.
-Prompt below 👇
-
-#youart #youartcpp
 ```
 
 ### Reconnaissance spacecraft flying over a gas giant
@@ -1212,6 +1111,157 @@ Mission failed successfully.
 MAGI-2 on @itsPolloAI 
 
 Prompt:Photorealistic comedy short, 16:9. The full frame shows third-person open-world video game footage of a fictional sun-soaked coastal crime city at golden hour ("Neon Coast"), with high-end realistic game graphics, pastel art-deco buildings, hot-pink and cyan neon, palm-lined boulevards, glossy wet asphalt, natural game camera motion and a clean generic HUD (a small circular minimap and a health bar, no readable text). No real game names, logos, brands, plates or music. A small rounded-corner facecam window sits in the bottom-right corner, about 22% of the screen width, fixed in size and position for the whole video. > > GAME CHARACTER LOCK: the in-game crook is a lanky man in a mustard tracksuit, gold chain, mirrored sunglasses and a bright pink flamingo pool float worn like a belt. He drives a tiny cream three-wheeler delivery van with a giant cartoonish hot dog sculpture bolted to the roof. He stays identical in every game shot. Police are generic patrol cars with no insignia text. > > STREAMER LOCK (facecam): Mika is a moody woman in her early 20s with a blunt dark bob and heavy bangs, smudged black eyeliner, silver hoop earring, a black over-ear gaming headset with a boom mic and an oversized charcoal hoodie. She sits in a dim room with purple LED strips, a glowing monitor on her face and a stuffed black cat on the shelf behind her. Same face, hair, headset and hoodie in every facecam moment. The facecam is a static medium close-up with a slight webcam look. Her mood is flat, unimpressed, sarcastic. > > AUDIO: game sound (engine, horns, sirens, crashes) under Mika's dry English deadpan reactions, plus an original upbeat synth-trap score that cuts to silence for the final beat. No gore, no blood, no guns fired at anyone. No text overlay. No watermark. > > [0-2s] Game: hard cut, the crook's tiny van fishtails onto a palm-lined boulevard, hot dog sculpture wobbling on the roof, neon streaking past. Facecam: Mika slumps in her chair, chin on her fist, deadpan: "Great. Stealing a hot dog. My life's work." > [2-4s] Game: two patrol cars swing in behind him, sirens blazing. Facecam: she doesn't move: "Oh no. Police. How unexpected." > [4-6s] Game: he swerves through a beach market and the van's roof hot dog clips a fruit stand, sending oranges flying. Facecam: one eyebrow lifts: "Subtle." > [6-8s] Game: he slams through a row of beach umbrellas, one snagging on the van roof and spinning like a helicopter blade. Facecam: she leans in slightly: "Okay, that's kind of cool." > [8-10s] Game: a flock of seagulls bursts up around the van and he panics, the van drifting sideways. Facecam: she flatly reads the chat: "Chat says seagulls are the real boss. I agree." > [10-12s] Game: he cuts through a wedding on the boardwalk, guests diving aside, the bride's bouquet landing on the hot dog. Facecam: she rolls her eyes: "Every game has a wedding. Every wedding has a problem." > [12-14s] Game: a third patrol car appears ahead and he U-turns on two wheels, the flamingo float flapping off his belt. Facecam: she looks away from the screen at nothing, sighs: "I'm so tired." > [14-16s] Game: wide shot, a long drawbridge ahead starts rising and he floors it. Facecam: she sits up, eyes narrowing: "No. No, you're not going to..." > [16-18s] Game: the van launches off the raised bridge, the flamingo float inflating in mid-air like a parachute. Facecam: her mouth falls open: "WHAT?!" > [18-20s] Game: slow floating shot over the bay, hot dog sculpture silhouetted against the sunset, the van drifting like a balloon. Facecam: she covers her mouth, trying not to laugh: "That is so dumb." > [20-22s] Game: the van drops, landing hard on the far side, tires bouncing, and the patrol cars pile up behind the open bridge. Facecam: she shoots both hands in the air: "Yes!" then freezes, embarrassed, and quickly drops them. > [22-24s] Game: he parks on the pier, hops out and bows to the camera with the flam…
+```
+
+### A romantic spark at a Miami auto garage
+
+[@PrometheanAIX](https://x.com/PrometheanAIX/status/2128175688322634035) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2128175688322634035/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2128175688322634035?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
+
+```text
+The Porsche isn't the only thing generating sparks in this garage.
+
+She came for the Porsche.
+
+She might be coming back for something else.
+
+➜ Video Prompt:
+
+Miami — Built, Not Bought
+
+Model: MAGI-2 | Higgsfield
+
+Duration: 30 seconds
+
+Location: Miami, Florida — Wynwood
+
+Time: Sunny afternoon
+
+Character & Environment References
+Man.png: Man 1, the main character and co-owner of Wynwood Auto Works. Handsome, charismatic, athletic and approachable.
+Mechanic.png: Man 2, an experienced automotive mechanic wearing a dark gray jumpsuit with subtle grease marks and a small Wynwood Auto Works chest logo.
+Woman.png: Woman 1, the client. An exceptionally beautiful woman in her early 30s with model-like facial features, wearing a white blouse, a finely checkered black-and-white pencil skirt and modest black heels.
+
+Shop1.png: Exterior architectural reference for the workshop, glass frontage, entrance and surrounding sidewalk.
+
+Shop2.png: Primary interior workshop reference, vehicle placement, automotive equipment and natural lighting.
+Shop3.png: Additional interior workshop reference, spatial layout and the restored silver Porsche 911.
+Maintain exact facial identities, hairstyles, clothing and physical proportions from the character reference sheets. Treat all three workshop images as different perspectives of the same physical location.
+
+Scene 1 | 0–3s — Arrival in Wynwood
+
+Man 1 (Man.png) walks along a vibrant Wynwood sidewalk toward his automotive workshop. Colorful street murals, palm trees, converted industrial buildings and casually dressed pedestrians. Beautiful Miami afternoon sunlight.
+
+Signature camera move 1: A dynamic tracking shot moves alongside him before sweeping into a frontal three-quarter angle, using passing pedestrians and architectural elements to create cinematic foreground parallax.
+
+Scene 2 | 3–6s — Automotive Craftsmanship
+
+Inside Wynwood Auto Works (Shop2.png, Shop3.png), Man 1 examines the restored silver Porsche 911 alongside Man 2 (Mechanic.png).
+Man 1 carefully examines the bodywork while the mechanic wipes his hands with a shop towel.
+
+Man 1: “How's she looking?”
+
+Man 2: “Almost ready.”
+
+They exchange confident, satisfied expressions.
+
+Scene 3 | 6–9s — Final Inspection
+
+Man 1 opens the driver's door and examines the beautifully restored cognac leather interior, classic dashboard and steering wheel.
+
+Signature camera move 2: A fluid cinematic sweep follows the Porsche's reflective silver bodywork, moves past the open driver's door and transitions into a close-up of Man 1 examining the interior. Sophisticated rack focus and realistic reflections across the polished surfaces.
+
+His expression communicates pride in the quality of their work.
+
+Scene 4 | 9–13s — The Client Arrives
+
+Woman 1 (Woman.png) enters through the glass-fronted workshop entrance (Shop1.png). Man 1 approaches her with a welcoming smile.
+
+He gestures toward her restored Porsche.
+Woman 1: “Wow. It looks incredible.”
+
+Man 1: “Wait till you see the engine.”
+
+She smiles with genuine enthusiasm.
+
+Scene 5 | 13–18s — An Unexpected Connection
+
+Man 1 and Woman 1 lean over the Porsche's open rear engine compartment. He points out details of the completed restoration while she listens with genuine interest.
+Man 1: “We rebuilt this from the ground up.”
+
+She turns toward him just as he turns toward her. Their faces are unexpectedly close. Their eyes meet, and spontaneous, warm smiles develop.
+
+An intimate cinematic close-up captures the subtle emotional connection. Brief lingering eye contact, softened expressions and a genuine smile that reaches their eyes.
+
+Neither character consciously initiates the flirtation. The attraction emerges naturally from the moment.
+
+Scene 6 | 18–22s — Back to Business
+
+They suddenly become aware that their eye contact has lingered longer than expected.
+
+Both straighten up and briefly look away, slightly awkward and flustered. Man 1 gives a sheepish smile and redirects his attention toward the Porsche. Woman 1 briefly looks d…
+```
+
+### Parody short drama of Journey to the West
+
+[@shadouyoua](https://x.com/shadouyoua/status/2128300690459992108) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2128300690459992108/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2128300690459992108?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
+
+```text
+卧槽，兄弟们，这个 MAGI-2 拍中文古装短剧真的太爽了！我直接笑喷，这还原度和原声口型简直没天理！
+
+别光看乐子，「3 张剧照一键拍 6 镜有声搞笑短剧」的 Agent 导演指令 + 抽帧锁景工作流我全部开源，拿去小红书、抖音起号直接起飞！！
+
+顺带说一下，OpenDesign Go 刚拿下全网首个 MAGI-2「7 天不限量」无限抽卡（12 月 11 日前买任意年付套餐即送，年付低至 5 折）！
+
+兄弟们说真的，你们一定要开声音看这条 31 秒的 86 版《西游记》女儿国魔改短剧—— 女儿国国王含泪哽咽的声线、唐僧满头大汗捻佛珠后突然一本正经算账、孙悟空「砰」一声推窗大喊「八戒去应聘御膳房总管了」、甚至结尾唐僧狂奔后国王独自叹的那声「哎……」——
+
+没配过一句后期音，没切过一次剪辑软件，全片 6 个 1080p 镜头居然一遍过、零重抽！
+
+以前用 AI 拍多镜头剧情短片，简直是折磨： 切一个镜头主角就换张脸、背景从烛光寝宫秒变大晴天、人物嘴型和配音各演各的，剪完一股浓浓的「AI 塑料味」。
+
+直到把 MAGI-2 接进自己的 Agent 跑完这一整条 31 秒短剧，我觉得视频圈这次是真的变天了：
+
+它第一次把「1080p 不崩的真人骨相 + 6 镜统一片场 + 原生中文对白口型与拟音」焊进了同一条生成流里！
+
+怎么把 MAGI-2 接进你自己的 Agent（Claude Code / Codex / OpenCode / Antigravity / Cursor），只扔 3 张角色图就全自动写出分镜、锁死片场、出片加字幕？这套实测一遍过的导演级工作流和现成指令直接收好👇
+
+说实话，MAGI-2 这次不是挤牙膏，是底层架构直接换代了：
+
+1、底座一口气拉到 480B 参数，最变态的是「单主干原生音画同步」——画面、微表情、中文对白口型、情绪语气、推窗脚步声（Foley）、甚至古筝配乐，全部在同一个流里同时长出来，出片就是带原生声场的 1080p；
+
+2、再加上多图参考（最多 5 张），我在第 1 镜只喂了女儿国国王和唐僧两张老剧照，结果连凤冠步摇、五佛冠飘带、袈裟金线都咬得死死的，动起来完全不糊脸。
+
+但很多人拿到 MAGI-2 拍短剧还是拍得像「碎片拼接」，原因就两个：
+
+1、只写画面不写声场和情绪转折，浪费了一半原生音频能力；
+2、没给后续镜头做「片场锚定」，镜头一换，灯光和房间就全变了。
+
+我把今天亲手跑出这条 6 镜一遍过成片的「MAGI-2 短剧导演 + 自动调 API + 精剪字幕」终版指令整理好了。
+
+全程不用打开任何网页后台或客户端，去 OpenDesign Go 控制台建好密钥配进本地 .env（变量名 OPENDESIGN_API_KEY），把下面整段话直接甩给你的 Agent 就能开拍：
+
+「你现在是爆款短剧导演 + 视频流水线工程师。请先阅读 https://open-design.ai/zh/help/cloud-api/#choose-model 的『使用 MAGI-2 生成视频』一节，按下面流程帮我把【我的剧本脑洞 + 角色参考图】做成 1080p 原生中文有声成片： 1️⃣ 拆 5 秒黄金分镜：把剧情拆成 5–6 个独立 5 秒镜头，每镜严格只安排 1 人开口、台词控制在 15–22 字（防止赶嘴或截断），并补齐【人物微表情/动作反差】【固定布景与光影】【运镜节奏】【原生中文台词+情绪音色+环境拟音/BGM 转折】四维度英文 Prompt（台词保留精确中文引号）。 2️⃣ 先拍第 1 镜，再用『抽帧锁景』保连续性：先上传角色图并调 POST https://amr-link.open-design.ai/api/v1/media/videos/tasks（model: "magi-2", resolution: "1080p", duration: 5, ratio: "16:9"）跑出第 1 镜；验片通过后，用 ffmpeg 从第 1 镜直接抽一帧画面（单人镜再裁切单人背景图）上传作为 role: "reference"，喂给后续所有镜头，0 成本把片场灯光、红纱、道具 100% 锁死！ 3️⃣ 自动轮询下片 + 语音卡点精剪：请求带唯一 Idempotency-Key，遇 429 并发上限自动排队重试；全部下载后用 ffmpeg 的 silencedetect 测出每句对白起止毫秒，做 EBU R128 响度统一、无缝拼接并烧录高可读中文字幕，直接输出可发布的 1080p MP4 成片。」
+
+--------------------指令分割线--------------------
+
+三条今天实测踩出来的 MAGI-2 拍中文短剧压箱底技巧，照抄少走 90% 弯路：
+
+1️⃣ 「首镜抽帧锁片场」比纯靠文字描述稳 10 倍：唐僧原图背景其实是蓝天白云，但第 1 镜生成出烛光寝宫后，我直接从第 1 镜截帧喂给 S02–S06，结果全片 6 个镜头连烛台、宫灯和红纱位置都一模一样，一分生图费都没多花。
+
+2️⃣ Prompt 里一定要写「喜剧声场反差」：OpenDesign Go 的 MAGI-2 接口默认强制开原生音频，把「古筝骤停、木窗砰一声推开、急促脚步声、结尾无奈叹气」写进 Prompt，喜剧节奏直接拉满。
+
+3️⃣ 每镜单人说话 + 15–22 字最稳：MAGI-2 单条固定 4–5 秒，卡在这个字数区间，情绪停顿、口型同步和前后镜头的角色声线一致性高到离谱。
+
+说白了，跑这种多镜头短剧 Agent 工作流，最劝退的根本不是写代码，而是订阅太碎 + 抽卡烧钱心疼——以前写剧本一个 Key、画参考图一个 Key、跑视频一个 Key，按秒扣费稍微重抽几条就肉疼。
+
+我这次直接接的 OpenDesign Go（140K+ GitHub Stars 开源团队推出，SLA 99.99% 稳得一批）： 一个 API Key 直接接入 Claude Code、Codex、OpenCode 等 20+ Agent，打包 100+ 前沿大模型和图片 / 视频 / 音频模型（Claude、GPT、Gemini、DeepSeek、MAGI-2、Seedance、Seedream、Nano Banana、ElevenLabs 等），团队多人各自独立 Key 共享额度、0 席位费，首月只要 $8，最高 $220 额度。
+
+重点是现在窗口期真的太香了（活动权益截止 12 月 11 日）：
+
+🔥 全网首个推出 MAGI-2 不限量使用的平台：购买任意年付套餐，MAGI-2 直接送 7 天不限量（从购买时开始计时）！
+
+🔥 一共 7 款王炸模型全部 7 天无限用：MAGI-2 + DeepSeek V4.1 Flash、HunYuan 4 Flash + GPT Image 2.0、Nano Banana 2、Seedream 5.0、Seedream 5.5——写剧本、出定妆照、狂抽 1080p 有声视频全包圆！
+
+@OpenDesignHQ
 ```
 
 <a id="music-video"></a>
@@ -2089,6 +2139,109 @@ Ultra-photorealistic footage captured on a professional-grade cinema camera with
 Match the reference image's luxury editorial photography…
 ```
 
+### UGC ad of a man unboxing multivitamins
+
+[@abs_crea8or](https://x.com/abs_crea8or/status/2128372104793919518) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2128372104793919518/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2128372104793919518?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
+
+```text
+Made with MAGI-2
+
+Prompt:
+Create a high-energy, realistic 15-second User Generated Content (UGC) product advertisement featuring a Zimbabwean man in his mid-to-late 20s unboxing and trying a premium daily multivitamin supplement.
+
+The video should feel like authentic smartphone footage captured at home, not a traditional commercial. Use rapid jump cuts, satisfying ASMR sounds, natural reactions, realistic movements, and cinematic product close-ups.
+
+PRODUCT: VITALEAF DAILY MULTIVITAMIN.
+
+A premium daily multivitamin supplement in a matte-forest-green bottle with a brushed gold cap, a clean white label with minimal typography, a tamper-proof foil seal, a child-resistant push-and-turn cap, soft oval capsules in warm amber, a small scoop-free pour spout, and a slim 30-day pill organizer included in the box.
+
+SHOT 1: THE ARRIVAL (0-2s)
+
+[Medium shot, eye-level]
+
+The man stands in his kitchen with a small delivery box branded "VITALEAF DAILY" on the counter. He tears the sealing tape open in one satisfying motion.
+
+SFX: Loud, crisp tape ripping sound.
+
+SHOT 2: THE REVEAL (2-4s)
+
+[Medium shot, slightly low angle]
+
+He lifts the lid, pulls out the green bottle, and reveals the clean label and gold cap. He looks genuinely impressed.
+
+Dialogue: "Okay, this finally came!"
+
+SFX: Cardboard movement, packaging rustling, bottle sliding out.
+
+SHOT 3: THE CLOSE LOOK (4-7s)
+
+[Full shot, clean jump cut]
+
+He holds the VITALEAF bottle up to the camera, runs his thumb along the gold cap, and peels off the foil seal. He pushes and twists the child-resistant cap open and the foil pops.
+
+Dialogue: "Look at this! The packaging feels so premium."
+
+SFX: Foil peeling, cap clicking open, soft capsule rattle.
+
+SHOT 4: THE DAILY ROUTINE (7-11s)
+
+[Close-up, 45-degree angle]
+
+He pours a capsule into his palm, shows it to the camera, then fills a glass of water. He fills one compartment of the pill organizer, then takes the capsule with a sip of water. He raises his eyebrows, clearly impressed by how easy it is to swallow.
+
+SFX: Capsules pouring, glass filling, pill organizer lid clicking, water sip.
+
+SHOT 5: THE FINAL EXPERIENCE (11-13s)
+
+[Medium shot, eye-level]
+
+He puts on his jacket, grabs his keys, glances at the bottle on the counter, and smiles directly at the camera.
+
+Dialogue: "Wait... this is the easiest part of my morning routine!"
+
+SHOT 6: HERO PRODUCT SHOT (13-15s)
+
+[Slow cinematic close-up]
+
+The VITALEAF DAILY bottle sits on the kitchen counter beside its open box, the pill organizer, a glass of water, and a bowl of fresh fruit. Soft natural window light reflects across the matte-forest-green bottle and gold cap.
+
+Final dialogue: "This is officially my new favourite daily habit."
+
+VIDEO STYLE:
+
+- Vertical 9:16 format.
+- Total duration: 15 seconds.
+- Ultra-realistic smartphone footage.
+- Natural human movements and expressions.
+- Fast-paced jump cuts.
+- Crisp product details.
+- Realistic foil peeling, capsule pouring, and cap opening.
+- Authentic ASMR sound design.
+- Natural indoor lighting.
+- No artificial-looking CGI.
+- Consistent product design across every shot.
+- Accurate hand movements and realistic product interactions.
+
+The final result should look like a genuine viral product-review video filmed by a real customer.
+
+**Note:** I kept the claims general (a daily routine, no cures or medical results) so the ad stays safe on Meta and X. If you post it, add a line like "Not medical advice. Consult a healthcare professional," and avoid claims such as "boosts immunity" or "cures fatigue."
+```
+
+### Live-action surf commercial featuring Pyroclash
+
+[@zioaxie](https://x.com/zioaxie/status/2128444142258925876) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2128444142258925876/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2128444142258925876?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
+
+```text
+Guess who's the hottest one on this beach? 🔥
+
+Pyroclash from @fableborne as a live-action surf commercial.
+Season 6 on @Ronin_Network.
+
+Made with MAGI-2.
+
+Workflow + prompt ↓
+```
+
 <a id="comparison"></a>
 
 ## Tests & comparisons
@@ -2224,14 +2377,6 @@ Prompt below 👇
 
 ```text
 A bunker shot with a twist: one ball in the cup, one on the lip. Boreal-H3 lands it. Magi-2 drops a ball. Full prompt in the comments.
-```
-
-### Label tracking comparison of Boreal-H3 and Magi-2
-
-[@Creatify_Labs](https://x.com/Creatify_Labs/status/2126491025103634662) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2126491025103634662/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2126491025103634662?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
-
-```text
-Three labels: MOTOR, FRAME, BATTERY. Boreal-H3 shows all three. Magi-2 never does. Video is muted. Full prompt in the comments.
 ```
 
 ### Camera descending in a gallery test comparison
@@ -2628,4 +2773,12 @@ magi-2'yi neden kimse konuşmuyor anlamıyorum
 sand ai'ın yeni modeli, bu videoyu 75 krediye çıkardı. ben mi abartıyorum yoksa herkes mi kaçırıyor
 
 denemek isteyenler için prompt yorumlarda👇
+```
+
+### Video generated using GPT image and MAGI-2
+
+[@wquguru](https://x.com/wquguru/status/2128415711907418494) · [Watch](https://www.sandbase.ai/lab/media/x/magi-2/2128415711907418494/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/magi-2/2128415711907418494?utm_source=github&utm_medium=docs&utm_campaign=awesome-magi-2&utm_content=prompt-index)
+
+```text
+GPT Image + MAGI-2（prompt）
 ```
